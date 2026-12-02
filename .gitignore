@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local Expedia data and extraction outputs (do not redistribute)
+/expedia_output/
+**/expedia_output/
+/itineraries.csv
+**/itineraries.csv
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+EXPEDIA_RESULTS.zip
+EXPEDIA_DESKTOP.zip
