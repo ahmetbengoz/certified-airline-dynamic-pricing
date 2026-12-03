@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this reproduction software and the associated research manuscript."
+type: software
+title: "Demand audits in dynamic pricing: regret bounds within finite model families"
+version: 0.7.0
+date-released: 2026-12-03
+authors:
+  - family-names: "Bengöz"
+    given-names: "Ahmet"
+    orcid: "https://orcid.org/0000-0002-5772-4734"
+repository-code: "https://github.com/ahmetbengoz/certified-airline-dynamic-pricing"
+license: MIT

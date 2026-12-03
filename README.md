@@ -1,18 +1,19 @@
-# Dynamic pricing with unobserved purchase incidence
+# Certified airline dynamic pricing research
 
-Current research software: **[v0.6.0](v06/README.md)**, 3 December 2026.
+The current methodological study is in **[v07/](v07/)**:
 
-The current study develops regret bounds and signal-contingent policies for the
-value of demand audits in finite fixed-model inventory problems. It uses 2026 and
-2022 offered-price grids; demand, audit purchases/nonpurchases, arrivals and
-inventory are controlled experimental inputs. No actual airline conversion or
-realized revenue improvement is claimed.
+**Demand audits in dynamic pricing: regret bounds within finite model families**
 
-Start with [v06/README.md](v06/README.md), including input provenance, complete
-reproduction, assumptions, tests and numerical scope. Public files include source
-code and aggregate results. Third-party raw data, source-derived individual price
-grids, private numerical evidence and the unpublished manuscript are excluded.
+Version 0.7 adds matched experiments with closer demand models, known and uncertain
+arrival probabilities, a separation-dependent audit bound and independent class-policy
+verification. Observed fare grids are combined with designed demand, audit and inventory
+processes. Actual airline conversion, physical inventory and realized revenue effects
+are not estimated. The methods diagnose small finite-model inventory problems.
 
-The earlier root-level code remains a historical v0.5 snapshot. Its instructions
-are preserved in [README_v05.md](README_v05.md); use v06 for the current study.
-No journal acceptance, publication or Zenodo DOI is claimed.
+See [v07/README.md](v07/README.md) for all assumptions, source archives, pinned
+dependencies and the complete nine-stage reproduction command. Code and aggregate
+outputs are public; third-party raw quotes and case-level private outputs are omitted.
+No manuscript acceptance, publication or repository DOI is claimed.
+
+The earlier v06 package remains in [v06/](v06/). Root-level historical code and
+[README_v05.md](README_v05.md) describe v05 and do not implement v07.

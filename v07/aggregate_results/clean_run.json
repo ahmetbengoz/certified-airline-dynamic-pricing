@@ -1,0 +1,47 @@
+[
+  {
+    "stage": "prepare_sources.py",
+    "seconds": 6.865669587999946,
+    "status": "passed"
+  },
+  {
+    "stage": "expedia_cases.py",
+    "seconds": 8.52950409999994,
+    "status": "passed"
+  },
+  {
+    "stage": "make_cases.py",
+    "seconds": 0.2907486459999973,
+    "status": "passed"
+  },
+  {
+    "stage": "verify_math.py",
+    "seconds": 1.6959791699999869,
+    "status": "passed"
+  },
+  {
+    "stage": "run_study.py",
+    "seconds": 59.70335028699992,
+    "status": "passed"
+  },
+  {
+    "stage": "extended_checks.py",
+    "seconds": 86.26412056099991,
+    "status": "passed"
+  },
+  {
+    "stage": "audit_sensitivity.py",
+    "seconds": 24.43411896800012,
+    "status": "passed"
+  },
+  {
+    "stage": "summarize.py",
+    "seconds": 3.435884481999892,
+    "status": "passed"
+  },
+  {
+    "stage": "summarize_sensitivity.py",
+    "seconds": 1.1731668880001962,
+    "status": "passed"
+  }
+]

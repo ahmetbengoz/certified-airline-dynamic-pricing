@@ -1,0 +1,20 @@
+{
+  "checked_date": "2026-12-03",
+  "sources": [
+    {
+      "authors": "Bian, Wang, Qi",
+      "url": "https://arxiv.org/abs/2411.08126",
+      "status": "Versioned arXiv preprint; v3 revised 22 May 2026. No journal reference on checked arXiv record."
+    },
+    {
+      "authors": "Chatterjee, Doyen, Raskin, Sankur",
+      "url": "https://doi.org/10.4230/LIPIcs.ICALP.2025.150",
+      "status": "Published conference paper, 30 June 2025, ICALP / LIPIcs 334, 150:1\u2013150:17."
+    },
+    {
+      "authors": "Gong, You, Zhang",
+      "url": "https://doi.org/10.1287/opre.2025.1779",
+      "status": "INFORMS publisher page: online 12 December 2025; journal citation Operations Research 74(2), 879\u2013897 (2026)."
+    }
+  ]
+}

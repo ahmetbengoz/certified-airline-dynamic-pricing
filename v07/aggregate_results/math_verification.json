@@ -1,0 +1,41 @@
+[
+  {
+    "grid": [
+      80.0,
+      160.0,
+      320.0
+    ],
+    "history_policies": 729,
+    "exact": 0.02088800767621556,
+    "signal_exact": 0.013715515048016724,
+    "signal_bound": 0.005098871972843113,
+    "enumeration_difference": 0.0,
+    "signal_lp_difference": 5.204170427930421e-18
+  },
+  {
+    "grid": [
+      140.0,
+      180.0,
+      240.0
+    ],
+    "history_policies": 729,
+    "exact": 0.04593191835349508,
+    "signal_exact": 0.02563690684651984,
+    "signal_bound": 0.020283880159436257,
+    "enumeration_difference": 7.632783294297951e-17,
+    "signal_lp_difference": 0.0
+  },
+  {
+    "grid": [
+      50.0,
+      200.0,
+      500.0
+    ],
+    "history_policies": 729,
+    "exact": 0.0,
+    "signal_exact": 0.0,
+    "signal_bound": 0.0,
+    "enumeration_difference": 0.0,
+    "signal_lp_difference": 0.0
+  }
+]

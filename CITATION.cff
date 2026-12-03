@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "Please cite this reproduction software and the associated research manuscript."
 type: software
-title: "Dynamic pricing with unobserved purchase incidence: regret bounds and the value of demand audits"
-version: 0.6.0
+title: "Demand audits in dynamic pricing: regret bounds within finite model families"
+version: 0.7.0
 date-released: 2026-12-03
 authors:
   - family-names: "Bengöz"
