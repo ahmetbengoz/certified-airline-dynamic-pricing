@@ -1,0 +1,42 @@
+{
+  "rows": 38584829,
+  "routes": 50,
+  "itineraries": 1073215,
+  "search_start": "2026-03-12",
+  "search_end": "2026-09-30",
+  "departure_start": "2026-03-19",
+  "departure_end": "2027-03-29",
+  "minimum_fare": 19,
+  "maximum_fare": 5046,
+  "invalid_rows": 0,
+  "duplicate_itinerary_days": 0,
+  "eligible_contexts": 13097,
+  "cases": 142,
+  "case_routes": 50,
+  "selection_salt": "incidence-audit-v6|",
+  "selected_strata": 150,
+  "skipped_quantile_grids": 8,
+  "period": "2026-07-01 through 2026-09-30",
+  "grid_days_before_departure": [
+    35,
+    90
+  ],
+  "common_days": {
+    "count": 142.0,
+    "mean": 50.69718309859155,
+    "std": 4.644816277305819,
+    "min": 35.0,
+    "25%": 49.0,
+    "50%": 51.0,
+    "75%": 54.75,
+    "max": 56.0
+  },
+  "grid_sizes": {
+    "4": 111,
+    "3": 31
+  },
+  "archive_sha256": "d38ca0afcc33e224655abe27c805066425efcdfd4164ec37cbd93b130d79c543",
+  "source_version": 3,
+  "source_url": "https://www.kaggle.com/datasets/pooyanayebi/airfare-time-machine-us-flight-prices",
+  "observed_fields": "offered prices and schedules only; no purchases, no-purchases or inventory"
+}

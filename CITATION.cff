@@ -1,12 +1,12 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite this repository."
-title: "Certified pricing under observationally equivalent demand models"
+message: "Please cite this reproduction software and the associated research manuscript."
 type: software
+title: "Dynamic pricing with unobserved purchase incidence: regret bounds and the value of demand audits"
+version: 0.6.0
+date-released: 2026-12-03
 authors:
   - family-names: "Bengöz"
     given-names: "Ahmet"
     orcid: "https://orcid.org/0000-0002-5772-4734"
-version: "0.5.0"
-date-released: 2026-12-03
 repository-code: "https://github.com/ahmetbengoz/certified-airline-dynamic-pricing"
 license: MIT
