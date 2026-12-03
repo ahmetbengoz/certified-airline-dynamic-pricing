@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this repository."
+title: "Certified pricing under observationally equivalent demand models"
+type: software
+authors:
+  - family-names: "Bengöz"
+    given-names: "Ahmet"
+    orcid: "https://orcid.org/0000-0002-5772-4734"
+version: "0.5.0"
+date-released: 2026-12-03
+repository-code: "https://github.com/ahmetbengoz/certified-airline-dynamic-pricing"
+license: MIT

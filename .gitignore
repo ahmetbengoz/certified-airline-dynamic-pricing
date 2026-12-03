@@ -233,3 +233,13 @@ __marimo__/
 *.sqlite-shm
 EXPEDIA_RESULTS.zip
 EXPEDIA_DESKTOP.zip
+
+# Private evidence and local experiment outputs
+/private_evidence/
+/results_full/
+/results_expedia/
+/part1/
+/part2/
+/part3/
+**/Organized_Survey_Data.csv
+**/msom.2013.0466-sm-data.zip

@@ -1,0 +1,97 @@
+{
+  "full_2022": {
+    "nominal_worst_regret": 0.03905037536577823,
+    "rectangular_worst_regret": 0.0338114515109328,
+    "average_kernel_worst_regret": 0.016118629322139106,
+    "central_nominal": 0.012438112326411004,
+    "rectangular_residual": 0.012568732006179468,
+    "best_library_deterministic": 0.01185559436202858,
+    "mixture_upper": 0.009457349716607596,
+    "augmented_mixture_upper": 0.009172561069001713,
+    "enhanced_lower": 0.004313591028045357,
+    "augmented_gap": 0.004858970040956324
+  },
+  "subset_128": {
+    "index": 3104.4765625,
+    "baseline_upper": 0.008738397557233903,
+    "augmented_upper": 0.008458079205281622,
+    "old_lower": 0.00380111653091454,
+    "prefix_upper_prefix": 0.00753535100187365,
+    "reveal_lower": 0.002927020739734265,
+    "combined_upper_prefix": 0.007534097816751023,
+    "combined_lower": 0.003813211306773903,
+    "combined_gap": 0.003720886509977119,
+    "feasible_columns": 3.3984375,
+    "relaxed_columns": 2.046875,
+    "seconds_prefix": 0.1260822151015777,
+    "qmdp_uniform_revenue": 0.011292479821939531,
+    "qmdp_uniform_regret": 0.008608234270176197,
+    "qmdp_dual": 0.008675459037348792,
+    "prefix_upper_final": 0.00753535100187365,
+    "combined_upper_final": 0.007185477515003386,
+    "hybrid_lower": 0.005024205731115204,
+    "certified_gap": 0.002161271783888232,
+    "seconds_final": 0.1753602888984478,
+    "block1_fixed": 0.010587637986795781,
+    "block1_switching": 0.01068729551744288,
+    "block2_fixed": 0.009847607188813364,
+    "block2_switching": 0.009884954045629925,
+    "block4_fixed": 0.009326091918877486,
+    "block4_switching": 0.009329141285045382,
+    "block8_fixed": 0.008738397557234025,
+    "block8_switching": 0.008738397557233964,
+    "old_gap": 0.004656962674367082
+  },
+  "subset_gap_le_1pp": 128,
+  "subset_gap_le_half_pp": 107,
+  "subset_gap_le_1e_8": 47,
+  "subset_runtime_seconds": {
+    "prefix_median": 0.11262420749994814,
+    "hybrid_median": 0.03929387599998785,
+    "posterior_median": 0.16422358299996626
+  },
+  "sensitivity_32": {
+    "flight_specific": {
+      "nominal": 0.032339077749959644,
+      "average_kernel": 0.0200026488869284,
+      "fixed_mixture": 0.010545515241071468,
+      "prefix_upper": 0.010058736608529547,
+      "lower": 0.006239879977669925,
+      "gap": 0.003818856630859612
+    },
+    "flight_specific_offset": {
+      "nominal": 0.032603115129095306,
+      "average_kernel": 0.018870726919685846,
+      "fixed_mixture": 0.010591543604245303,
+      "prefix_upper": 0.009842612941241903,
+      "lower": 0.006011688206767891,
+      "gap": 0.003830924734474
+    },
+    "low_arrival": {
+      "nominal": 0.04019864998091608,
+      "average_kernel": 0.024503581030323372,
+      "fixed_mixture": 0.013633800224547125,
+      "prefix_upper": 0.012983070536237784,
+      "lower": 0.0089018627609868,
+      "gap": 0.004081207775250972
+    },
+    "low_conversion": {
+      "nominal": 0.04262482245998756,
+      "average_kernel": 0.023409841732814678,
+      "fixed_mixture": 0.013803776333693996,
+      "prefix_upper": 0.013227935785397197,
+      "lower": 0.009502220267815399,
+      "gap": 0.0037257155175817657
+    },
+    "pooled_original": {
+      "nominal": 0.033053610411436674,
+      "average_kernel": 0.013203395169838743,
+      "fixed_mixture": 0.008437213461254296,
+      "prefix_upper": 0.0075918056489131065,
+      "lower": 0.0038540966487928176,
+      "gap": 0.0037377090001203058
+    }
+  },
+  "tiny2_max_gap": 1.0061396160665481e-16,
+  "tiny3_max_gap": 9.974659986866641e-17
+}

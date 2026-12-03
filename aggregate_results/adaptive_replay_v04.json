@@ -1,0 +1,7 @@
+{
+  "contexts": 128,
+  "belief_depth3_metrics_exact_match": true,
+  "hybrid_certificate_metrics_exact_match": true,
+  "posterior_benchmark_metrics_exact_match": true,
+  "runtime_excluded": true
+}

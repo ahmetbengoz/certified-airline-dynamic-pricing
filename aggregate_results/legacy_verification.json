@@ -1,0 +1,27 @@
+{
+  "L1Prices.xls": {
+    "rows": 16383,
+    "columns": 17,
+    "all_cells_match": true
+  },
+  "MarketCharacteristics.xls": {
+    "rows": 42,
+    "columns": 14,
+    "all_cells_match": true
+  },
+  "MissingDates_L1.xls": {
+    "rows": 1994,
+    "columns": 4,
+    "all_cells_match": true
+  },
+  "MissingDates_OTA.xls": {
+    "rows": 3580,
+    "columns": 4,
+    "all_cells_match": true
+  },
+  "OTAPrices.xls": {
+    "rows": 16383,
+    "columns": 18,
+    "all_cells_match": true
+  }
+}

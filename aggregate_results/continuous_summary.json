@@ -1,0 +1,22 @@
+{
+  "contexts": 16,
+  "fit_grid_points": 25,
+  "evaluation_grid_points": 441,
+  "evaluation_points_total": 7056,
+  "max_leaves": 8192,
+  "tolerance_fraction": 0.001,
+  "six_model_lower_mean": 0.0028062769227490208,
+  "means": {
+    "grid_fit": 0.006585873131641788,
+    "mesh_441": 0.006585873131641809,
+    "witness_lower": 0.006585873131641809,
+    "certified_upper": 0.011967204970031946,
+    "certificate_width": 0.0053813318383901,
+    "leaves": 7578.0,
+    "active_policies": 1.8125,
+    "seconds": 2.375891808875
+  },
+  "max_certified_upper": 0.0335574299941175,
+  "tolerance_met": 2,
+  "all_witnesses_below_upper": true
+}

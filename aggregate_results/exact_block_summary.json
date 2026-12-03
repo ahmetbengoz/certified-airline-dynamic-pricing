@@ -1,0 +1,12 @@
+{
+  "exact_block1_fixed": 0.010587288511279292,
+  "exact_block2_fixed": 0.009093551866059807,
+  "exact_block1_switching": 0.0106787369047356,
+  "exact_block2_switching": 0.009123044424726136,
+  "combined_upper": 0.007185477515003386,
+  "max_dual_gap": 4.597017211338539e-17,
+  "contexts": 128,
+  "combined_vs_block2_relative_reduction": 0.20982718074969098,
+  "block2_strictly_better_count": 0,
+  "combined_strictly_better_count": 81
+}
