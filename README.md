@@ -1,6 +1,11 @@
-# Certified airline dynamic pricing research
+# Allocating demand audits in inventory-constrained dynamic pricing
 
-The current methodological study is in **[v07/](v07/)**:
+Current reproduction software and input instructions: **[v08](v08/README.md)**. The study compares budgeted audits of shopper outcomes and arrivals, audits reported flight availability, and evaluates a fixed-menu decision with actual, selected hotel booking labels. The inventory experiments and finite-family restrictions are documented in the package.
+
+## Earlier research software
+
+
+The previous methodological study is in **[v07/](v07/)**:
 
 **Demand audits in dynamic pricing: regret bounds within finite model families**
 

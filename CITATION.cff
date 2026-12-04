@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "Please cite this reproduction software and the associated research manuscript."
 type: software
-title: "Demand audits in dynamic pricing: regret bounds within finite model families"
-version: 0.7.0
-date-released: 2026-12-03
+title: "Allocating demand audits in inventory-constrained dynamic pricing"
+version: 0.8.0
+date-released: 2026-12-04
 authors:
   - family-names: "Bengöz"
     given-names: "Ahmet"
