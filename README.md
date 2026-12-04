@@ -1,6 +1,6 @@
 # Allocating demand audits in inventory-constrained dynamic pricing
 
-Current reproduction software and input instructions: **[v08](v08/README.md)**. The study compares budgeted audits of shopper outcomes and arrivals, audits reported flight availability, and evaluates a fixed-menu decision with actual, selected hotel booking labels. The inventory experiments and finite-family restrictions are documented in the package.
+Current reproduction software and data acquisition instructions are in **[v09](v09/README.md)**. The budget experiment evaluates 43,168 allocations on 284 fare grids, with source-specific results and nine omitted demand models. Earlier twelve-grid results and the chronological hotel replay are documented in [v08](v08/README.md).
 
 ## Earlier research software
 

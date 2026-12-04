@@ -1,0 +1,21 @@
+{
+  "evaluations": 43168,
+  "configurations": 2272,
+  "matched_v08_core_settings": 8,
+  "maximum_core_mean_difference": 3.552713678800501e-15,
+  "case_file_sha256": "8229d443534d6edfb43adb9510c4958cdc58aaf0946fbdab2c98abdc2792819d",
+  "focal_strict_counts": [
+    12,
+    116,
+    128,
+    125,
+    253
+  ],
+  "pooled_stress_counts": [
+    215,
+    69,
+    0
+  ],
+  "expanded_program_sha256": "fb1124ae8be2a7e2c6dde31ae733f5bed4017452739e4671b8964c3023364502",
+  "report_program_sha256": "5445441c341f1d328be29d50fd34f050215aecda3f8556c858bb9f2d3f357378"
+}

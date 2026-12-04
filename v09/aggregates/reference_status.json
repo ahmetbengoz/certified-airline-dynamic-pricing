@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-04",
+  "preprints": [
+    {
+      "first_author": "Bian",
+      "version_url": "https://arxiv.org/abs/2411.08126v3"
+    },
+    {
+      "first_author": "Ao",
+      "version_url": "https://arxiv.org/abs/2603.24974v3"
+    },
+    {
+      "first_author": "Wan",
+      "version_url": "https://arxiv.org/abs/2602.05340v1"
+    },
+    {
+      "first_author": "Ahmadnejadsaein",
+      "version_url": "https://arxiv.org/abs/2610.40557v1"
+    },
+    {
+      "first_author": "Xiong",
+      "version_url": "https://arxiv.org/abs/2602.11505v2"
+    }
+  ],
+  "wan_prior_workshop_author_source": "https://moliu15.github.io/research/",
+  "ahmadnejadsaein_author_source": "https://elhousni.orie.cornell.edu/",
+  "gong_journal_record": "Operations Research 74(2), 879–897",
+  "gong_doi": "https://doi.org/10.1287/opre.2025.1779"
+}

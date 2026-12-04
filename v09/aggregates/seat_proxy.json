@@ -1,0 +1,53 @@
+{
+  "rows": 1248050,
+  "itineraries": 42234,
+  "consecutive_pairs": 1102040,
+  "nonmissing_both": 1248050,
+  "agreed_rows": 1248042,
+  "agreed_zero": 32453,
+  "reported_values": {
+    "0.0": 32453,
+    "1.0": 61489,
+    "2.0": 60007,
+    "3.0": 54353,
+    "4.0": 71152,
+    "5.0": 46826,
+    "6.0": 43719,
+    "7.0": 599861,
+    "8.0": 20975,
+    "9.0": 252126,
+    "10.0": 5081
+  },
+  "agreed": {
+    "pairs": 1102033,
+    "increases": 165201,
+    "flat": 766261,
+    "decreases": 170571,
+    "two_or_more_down": 117919,
+    "increase_fraction": 0.14990567433098645
+  },
+  "single_quote": {
+    "pairs": 1102033,
+    "increases": 165201,
+    "flat": 766261,
+    "decreases": 170571,
+    "two_or_more_down": 117919,
+    "increase_fraction": 0.14990567433098645
+  },
+  "same_minimum_fare": {
+    "pairs": 780693,
+    "increases": 87797,
+    "flat": 601213,
+    "decreases": 91683,
+    "two_or_more_down": 53736,
+    "increase_fraction": 0.11246033972380949
+  },
+  "strict": {
+    "pairs": 780693,
+    "increases": 87797,
+    "flat": 601213,
+    "decreases": 91683,
+    "two_or_more_down": 53736,
+    "increase_fraction": 0.11246033972380949
+  }
+}

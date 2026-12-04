@@ -1,0 +1,47 @@
+[
+  {
+    "stage": "legacy/reproduce.py",
+    "seconds": 180.403636358,
+    "sha256": "0e5f22ddc8da099c005597ef3bd7ecbc1760234166cd7d050a5143ae86119247"
+  },
+  {
+    "stage": "code/prepare_hotel.py",
+    "seconds": 15.02956763200001,
+    "sha256": "9fba565bd4bb3514b6bc4f668d067939d102bd9632b7af80a1ad6c8f589fc716"
+  },
+  {
+    "stage": "code/fit_hotel.py",
+    "seconds": 29.171558371999993,
+    "sha256": "c6bef00a19c03e5dba3a68e3d4ab444396bb11ef7c3a176000c4dac0530b1069"
+  },
+  {
+    "stage": "code/fit_hotel.py",
+    "seconds": 13.645804801999986,
+    "sha256": "c6bef00a19c03e5dba3a68e3d4ab444396bb11ef7c3a176000c4dac0530b1069"
+  },
+  {
+    "stage": "code/replay.py",
+    "seconds": 3.4879594610000026,
+    "sha256": "316c118e4eca23968fdd6408190543c5cbae33b2f15050cb6b4d9c16e23fd4ca"
+  },
+  {
+    "stage": "code/verify_design.py",
+    "seconds": 1.4936377220000168,
+    "sha256": "2d5cb3736c328936e905dccfb8c55362101cefe65ea41abc820d342c620166ba"
+  },
+  {
+    "stage": "code/allocation.py",
+    "seconds": 60.164134671,
+    "sha256": "430250cd497c9c2d12476330e2ad988b2c125897beedd8b26c3fa0e8477869c9"
+  },
+  {
+    "stage": "code/seat_proxy.py",
+    "seconds": 2.4807266939999977,
+    "sha256": "1c1c4e6173fa49fa28bfc7ae1729efe1696fd76411ed421bd6194ec010e80375"
+  },
+  {
+    "stage": "code/exhibits.py",
+    "seconds": 1.5319919300000038,
+    "sha256": "59f8eab546643dcccd03259edfc1c3f205b1ca331506901bc5e286df4b483478"
+  }
+]

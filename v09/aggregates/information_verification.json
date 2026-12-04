@@ -1,0 +1,41 @@
+{
+  "class_policy_checks": [
+    {
+      "classes": 2,
+      "trials": [
+        4
+      ],
+      "class_floor": 0.4500000000000001,
+      "exact_audit": 0.4500000000000001,
+      "constructed_policy": 0.456220945945946,
+      "affinity_upper": 0.7565813312393233,
+      "affinity_difference": 4.440892098500626e-16
+    },
+    {
+      "classes": 6,
+      "trials": [
+        2,
+        2
+      ],
+      "class_floor": 0.0,
+      "exact_audit": 0.011406990979092124,
+      "constructed_policy": 0.07826059577153417,
+      "affinity_upper": 1.0,
+      "affinity_difference": 4.440892098500626e-16
+    },
+    {
+      "classes": 6,
+      "trials": [
+        4,
+        4
+      ],
+      "class_floor": 0.0,
+      "exact_audit": 0.020161213260022796,
+      "constructed_policy": 0.12336938836661471,
+      "affinity_upper": 1.0,
+      "affinity_difference": 6.661338147750939e-16
+    }
+  ],
+  "arrival_vector_scalar_match": true,
+  "arrival_event_probability_check": true
+}

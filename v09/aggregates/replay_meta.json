@@ -1,0 +1,11 @@
+{
+  "train": 24813,
+  "calibration": 5336,
+  "test": 5188,
+  "used": 4944,
+  "days": 30,
+  "episodes": 309,
+  "T": 16,
+  "seed": 128105,
+  "assumption": "fixed archival price, choice and future sequence; artificial booking quota"
+}
