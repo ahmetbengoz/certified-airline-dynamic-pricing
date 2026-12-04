@@ -1,6 +1,6 @@
 # Allocating demand audits in inventory-constrained dynamic pricing
 
-Current reproduction software and data acquisition instructions are in **[v09](v09/README.md)**. The budget experiment evaluates 43,168 allocations on 284 fare grids, with source-specific results and nine omitted demand models. Earlier twelve-grid results and the chronological hotel replay are documented in [v08](v08/README.md).
+The [v10 reproduction guide](v10/README.md) covers the 284-grid budget experiment and the profile of the 31 unresolved comparisons. The pricing, hotel and availability experiments use the [v09 workflow](v09/README.md).
 
 ## Earlier research software
 
