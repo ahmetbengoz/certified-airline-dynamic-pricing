@@ -1,0 +1,20 @@
+{
+  "title": "Traffic counts or purchase outcomes? Allocating an airline’s measurement budget before pricing — replication software",
+  "version": "0.11.0",
+  "upload_type": "software",
+  "description": "Research software for comparing airline traffic counts and shopper purchase outcomes. The experiments combine observed fare grids, published airline search-conversion benchmarks and directional BTS T-100 capacity statistics with finite-family pricing models.",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Bengöz, Ahmet",
+      "orcid": "0000-0002-5772-4734"
+    }
+  ],
+  "keywords": [
+    "airline revenue management",
+    "demand measurement",
+    "minimax regret",
+    "dynamic pricing",
+    "airline capacity"
+  ]
+}

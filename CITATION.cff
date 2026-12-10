@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "Please cite this reproduction software and the associated research manuscript."
 type: software
-title: "Allocating demand audits in inventory-constrained dynamic pricing"
-version: 0.10.0
-date-released: 2026-12-04
+title: "Traffic counts or purchase outcomes? Allocating an airline’s measurement budget before pricing"
+version: 0.11.0
+date-released: 2026-12-10
 authors:
   - family-names: "Bengöz"
     given-names: "Ahmet"

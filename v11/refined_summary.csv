@@ -1,0 +1,7 @@
+family,source,refined_class,refined_even
+itinerary,ATM2026,8,8
+itinerary,Expedia2022,2,2
+login,ATM2026,3,44
+login,Expedia2022,3,50
+original,ATM2026,132,128
+original,Expedia2022,130,126
