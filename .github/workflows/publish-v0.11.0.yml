@@ -1,0 +1,31 @@
+name: Publish v0.11.0 release
+on:
+  push:
+    branches: [prepare-v0.11.0]
+    paths: ['.github/workflows/publish-v0.11.0.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Confirm the release target
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          target=$(gh release view v0.11.0 --repo "$GITHUB_REPOSITORY" --json targetCommitish --jq .targetCommitish)
+          test "$target" = "f78536f2eefa57afa91b2632a6894abfbc007abe"
+      - name: Synchronize the About description
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DESCRIPTION: "Replication software for airline demand measurement before pricing: traffic counts, purchase outcomes, published conversion benchmarks, and BTS T-100 capacity comparisons."
+        run: |
+          current=$(gh repo view "$GITHUB_REPOSITORY" --json description --jq .description)
+          if [ "$current" != "$DESCRIPTION" ]; then
+            gh repo edit "$GITHUB_REPOSITORY" --description "$DESCRIPTION"
+          fi
+      - name: Publish the prepared release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release edit v0.11.0 --repo "$GITHUB_REPOSITORY" --draft=false
