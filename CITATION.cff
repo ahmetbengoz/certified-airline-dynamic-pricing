@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite this reproduction software and the associated research manuscript."
 type: software
 title: "Traffic counts or purchase outcomes? Allocating an airline’s measurement budget before pricing"
-version: 0.13.0
+version: 0.13.1
 authors:
   - family-names: "Bengöz"
     given-names: "Ahmet"
