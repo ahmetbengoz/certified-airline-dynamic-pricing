@@ -1,6 +1,6 @@
 {
   "title": "Traffic counts or purchase outcomes? Allocating an airline’s measurement budget before pricing — replication software",
-  "version": "0.12.0",
+  "version": "0.13.0",
   "upload_type": "software",
   "description": "Replication software for comparing traffic counts and shopper purchase outcomes before pricing two departures. The common-plan experiment uses published airline search benchmarks on 284 observed fare grids and reports separate tests of worst-case and within-family performance.",
   "license": "MIT",

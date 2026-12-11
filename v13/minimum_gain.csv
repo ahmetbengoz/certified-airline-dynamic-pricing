@@ -1,0 +1,13 @@
+source,threshold_pp,grids,above
+Pooled,1e-05,284,27
+Pooled,0.01,284,20
+Pooled,0.05,284,7
+Pooled,0.1,284,2
+ATM2026,1e-05,142,17
+ATM2026,0.01,142,11
+ATM2026,0.05,142,3
+ATM2026,0.1,142,0
+Expedia2022,1e-05,142,10
+Expedia2022,0.01,142,9
+Expedia2022,0.05,142,4
+Expedia2022,0.1,142,2
