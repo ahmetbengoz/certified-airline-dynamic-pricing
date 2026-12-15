@@ -1,6 +1,12 @@
-# Booking labels or traffic counts? Choosing measurements under capacity constraints
+# When can a change in measurement spending be ruled out? Evidence from fare grids and booking records
 
-[Current study and reproduction instructions](v14/README.md)
+[Current decision rule, inputs and reproduction commands](v15/README.md)
+
+At a target of 0.05 percentage points in each benchmark group, the rule excludes all 25 fixed allocations on 120 of 284 grids and leaves 164 unresolved. A separate chronological comparison uses recorded gross booking amounts, including 5,376 bookings in the test weeks.
+
+## Earlier decision-support experiment
+
+[Version 0.14 study and reproduction instructions](v14/README.md)
 
 The study compares buying traffic counts with linking searches to purchase outcomes before a capacity decision. Optimizing the worst margin separately across two demand groups certifies four of 284 airline fare grids, with a largest common margin of 0.0193 percentage points. A separate chronological hotel replay scores three equal-budget measurement allocations using 27,343 held-out searches and 5,376 recorded bookings under imposed hourly quotas. The archive contains executable code and aggregate outputs.
 

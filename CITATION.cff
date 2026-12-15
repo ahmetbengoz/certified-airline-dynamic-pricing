@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "Please cite this reproduction software and the associated research manuscript."
 type: software
-title: "Booking labels or traffic counts? Choosing measurements under capacity constraints — replication software"
-version: 0.14.0
+title: "When can a change in measurement spending be ruled out? Evidence from fare grids and booking records — replication software"
+version: 0.15.0
 authors:
   - family-names: "Bengöz"
     given-names: "Ahmet"
