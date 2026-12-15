@@ -1,8 +1,8 @@
 {
-  "title": "Traffic counts or purchase outcomes? Allocating an airline’s measurement budget before pricing — replication software",
-  "version": "0.13.1",
+  "title": "Booking labels or traffic counts? Choosing measurements under capacity constraints — replication software",
+  "version": "0.14.0",
   "upload_type": "software",
-  "description": "Replication software for comparing traffic counts and shopper purchase outcomes before pricing two departures. The common-plan experiment uses published airline search benchmarks on 284 observed fare grids and reports separate tests of worst-case and within-family performance.",
+  "description": "Software for a cross-regime comparison of measurement budgets on 284 fare grids and a chronological replay with recorded hotel booking outcomes. Includes normalized pricing-policy losses, per-grid guarantees and weekly replay summaries.",
   "license": "MIT",
   "creators": [
     {
@@ -11,10 +11,10 @@
     }
   ],
   "keywords": [
-    "airline revenue management",
-    "demand measurement",
-    "minimax regret",
-    "dynamic pricing",
-    "airline capacity"
+    "decision support",
+    "measurement allocation",
+    "value of information",
+    "capacity allocation",
+    "booking data"
   ]
 }

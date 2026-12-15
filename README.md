@@ -1,4 +1,10 @@
-# Traffic counts or purchase outcomes? Allocating an airline’s measurement budget before pricing
+# Booking labels or traffic counts? Choosing measurements under capacity constraints
+
+[Current study and reproduction instructions](v14/README.md)
+
+The study compares buying traffic counts with linking searches to purchase outcomes before a capacity decision. Optimizing the worst margin separately across two demand groups certifies four of 284 airline fare grids, with a largest common margin of 0.0193 percentage points. A separate chronological hotel replay scores three equal-budget measurement allocations using 27,343 held-out searches and 5,376 recorded bookings under imposed hourly quotas. The archive contains executable code and aggregate outputs.
+
+## Earlier airline experiments
 
 Research software for comparing airline traffic counts and shopper purchase outcomes. The experiments combine observed fare grids, published airline search-conversion benchmarks and directional BTS T-100 capacity statistics with finite-family pricing models.
 
