@@ -1,6 +1,12 @@
-# When can a change in measurement spending be ruled out? Evidence from fare grids and booking records
+# What fee can a change in demand measurement justify? Evidence from fare grids and booking records
 
-[Current decision rule, inputs and reproduction commands](v15/README.md)
+[Version 0.16 software, data access and reproduction](v16/README.md)
+
+Compare a quoted change fee with a feasible policy and an unrestricted ceiling for a fixed or freely retuned incumbent. The 284 selected airline grids use modeled purchase outcomes. A separate chronological hotel forecast comparison uses observed booking amounts and permits a week without paid measurements.
+
+## Previous two-group exclusion test
+
+[Version 0.15 decision rule, inputs and reproduction commands](v15/README.md)
 
 At a target of 0.05 percentage points in each benchmark group, the rule excludes all 25 fixed allocations on 120 of 284 grids and leaves 164 unresolved. A separate chronological comparison uses recorded gross booking amounts, including 5,376 bookings in the test weeks.
 

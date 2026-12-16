@@ -1,8 +1,8 @@
 {
-  "title": "When can a change in measurement spending be ruled out? Evidence from fare grids and booking records — replication software",
-  "version": "0.15.0",
+  "title": "What fee can a change in demand measurement justify? Evidence from fare grids and booking records — replication software",
+  "version": "0.16.0",
   "upload_type": "software",
-  "description": "Two-sided bounds on achievable joint improvements for 25 fixed allocations on 284 fare grids, a capacity scaling check and a rolling-origin evaluation using recorded gross booking totals. Includes a user-set decision threshold, normalized inputs, executable analyses and weekly aggregates.",
+  "description": "Break-even fees under modeled airline demand, comparison with free retuning, independent stock and horizon tests, held-out and expanded demand families, and chronological hotel forecasts with an option to defer measurement. Includes a quote calculator, executable policies and aggregate results.",
   "license": "MIT",
   "creators": [
     {
