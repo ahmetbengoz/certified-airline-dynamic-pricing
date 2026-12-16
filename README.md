@@ -1,4 +1,10 @@
-# What fee can a change in demand measurement justify? Evidence from fare grids and booking records
+# Buying new measurements or improving the current rule? Bounding the fee for a change in demand data
+
+[Version 0.17 calculator, software and replication](v17/README.md)
+
+At a ten-cent change fee and free retuning, 42 of 284 modeled cases clear the threshold in an eight-law family. With seventeen laws, four clear it, 274 are excluded and six are open. A complementary chronological test allows the unpaid booking forecaster to tune its history window. Expected airline receipts are model outputs.
+
+## Earlier break-even calculations
 
 [Version 0.16 software, data access and reproduction](v16/README.md)
 

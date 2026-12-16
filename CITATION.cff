@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "Please cite this reproduction software and the associated research manuscript."
 type: software
-title: "What fee can a change in demand measurement justify? Evidence from fare grids and booking records — replication software"
-version: 0.16.0
+title: "Buying new measurements or improving the current rule? Bounding the fee for a change in demand data — replication software"
+version: 0.17.0
 authors:
   - family-names: "Bengöz"
     given-names: "Ahmet"

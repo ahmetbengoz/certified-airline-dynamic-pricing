@@ -1,8 +1,8 @@
 {
-  "title": "What fee can a change in demand measurement justify? Evidence from fare grids and booking records — replication software",
-  "version": "0.16.0",
+  "title": "Buying new measurements or improving the current rule? Bounding the fee for a change in demand data — replication software",
+  "version": "0.17.0",
   "upload_type": "software",
-  "description": "Break-even fees under modeled airline demand, comparison with free retuning, independent stock and horizon tests, held-out and expanded demand families, and chronological hotel forecasts with an option to defer measurement. Includes a quote calculator, executable policies and aggregate results.",
+  "description": "Pairwise belief-based fee ceilings and feasible event-dependent pricing rules distinguish computational uncertainty from demand uncertainty. Includes checks on two-period games, fee and margin screening, model-transfer tolerance, three measurement budgets and chronological booking forecast comparisons.",
   "license": "MIT",
   "creators": [
     {
