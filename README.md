@@ -1,5 +1,30 @@
 # Buying new measurements or improving the current rule? Bounding the fee for a change in demand data
 
+Research code, aggregate data, and reproduction materials for an auditable procurement screen that compares a changed measurement feed against the robust guarantee attainable by retuning the incumbent. The screen distinguishes economic exclusion from unresolved computation and bounds the value of resolving an open quote.
+
+## Reproduction archive — v0.20.0
+
+Download `replication-v0.20.0.zip` from the repository root at the corresponding release tag, extract it, and start with `final/README.md`. The self-contained archive preserves the versioned dependencies and includes the staged-screen audit, a model-agnostic calculator, matched stock/horizon experiments, interval-width diagnostics, archived aggregate bounds, and chronological hotel forecast benchmark.
+
+From the extracted archive root, run:
+
+```bash
+python -m pip install -r v14/requirements.txt
+python v17/exhibits.py --out regenerated/v17
+python v18/triage.py --summary --out regenerated/v18
+python v19/interval_audit.py --out regenerated/v19
+python final/staged_screen.py --out regenerated/final
+python final/screen.py --check --out regenerated/general_screen_check.csv
+```
+
+Archive SHA-256: `67f4b3e9025cfc2f4a672018dbfc4cffdb2e4d11a8c98517edebcd6ea43349ee`.
+
+At a hypothetical ten-cent fee per two-departure episode, 227 of 284 modeled fare grids exclude purchase, 42 cover the fee, and 15 remain open under eight demand laws and free retuning. Under 17 laws, the respective counts are 274, 4, and 6. A retrospective staged screen directs refinement to 93 of the 284 grids and reproduces all fully refined eight-law decisions. The generic calculator agrees with the specialized calculator in 13,632 grid-level comparisons.
+
+The fare grids are observed, but demand, inventory depletion and receipts are modeled. The matched normalized-price experiments use illustrative units; the hotel benchmark is not direct evidence of airline fee value. The archive does not redistribute the original provider archives or establish realized profits, actual runtime savings, or field validation. Raw-source reconstruction requires the original inputs and their applicable access terms. See the included README files for the reproduction scope and commands.
+
+## Earlier versions
+
 [Version 0.17 calculator, software and replication](v17/README.md)
 
 At a ten-cent change fee and free retuning, 42 of 284 modeled cases clear the threshold in an eight-law family. With seventeen laws, four clear it, 274 are excluded and six are open. A complementary chronological test allows the unpaid booking forecaster to tune its history window. Expected airline receipts are model outputs.
