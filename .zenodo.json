@@ -1,8 +1,8 @@
 {
   "title": "Buying new measurements or improving the current rule? Bounding the fee for a change in demand data — replication software",
-  "version": "0.17.0",
+  "version": "0.20.0",
   "upload_type": "software",
-  "description": "Pairwise belief-based fee ceilings and feasible event-dependent pricing rules distinguish computational uncertainty from demand uncertainty. Includes checks on two-period games, fee and margin screening, model-transfer tolerance, three measurement budgets and chronological booking forecast comparisons.",
+  "description": "Research software and aggregate inputs for a two-sided data-procurement fee screen against free incumbent retuning. Includes certified fee intervals, demand-family sensitivity, quote-decision regret bounds, a staged refinement audit, a model-agnostic calculator, matched stock/horizon experiments, interval-width diagnostics and a chronological hotel forecast benchmark. The archive reproduces the reported diagnostics from archived aggregate inputs; original provider archives are not redistributed. Modeled airline receipts and normalized-price experiments are not observed profits or field validation.",
   "license": "MIT",
   "creators": [
     {
@@ -12,9 +12,11 @@
   ],
   "keywords": [
     "decision support",
-    "measurement allocation",
+    "data procurement",
     "value of information",
-    "capacity allocation",
-    "booking data"
+    "dynamic pricing",
+    "minimax regret",
+    "demand uncertainty",
+    "reproducibility"
   ]
 }
