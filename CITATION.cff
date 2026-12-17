@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite this reproduction software and the associated research manuscript."
 type: software
 title: "Buying new measurements or improving the current rule? Bounding the fee for a change in demand data — replication software"
-version: 0.17.0
+version: 0.20.0
 authors:
   - family-names: "Bengöz"
     given-names: "Ahmet"
