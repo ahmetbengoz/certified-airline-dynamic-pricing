@@ -1,0 +1,1803 @@
+{
+  "sourceRows": 119390,
+  "retained": 21004,
+  "excludedSingleNightInvalidGuests": 16,
+  "cohortSummary": [
+    {
+      "hotel": "Resort Hotel",
+      "records": 7747,
+      "completed": 6579,
+      "calibrationCaps": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "baseRate": [
+        0.8403614457831325,
+        0.728515625
+      ],
+      "validationDays": 335,
+      "testDays": 243,
+      "validationRecords": 3405,
+      "testRecords": 2431
+    },
+    {
+      "hotel": "City Hotel",
+      "records": 13257,
+      "completed": 9155,
+      "calibrationCaps": [
+        1,
+        6,
+        9,
+        17
+      ],
+      "baseRate": [
+        0.785472972972973,
+        0.6548480463096961
+      ],
+      "validationDays": 335,
+      "testDays": 243,
+      "validationRecords": 6567,
+      "testRecords": 4329
+    }
+  ],
+  "identities": [
+    {
+      "hotel": "Resort Hotel",
+      "M": 56,
+      "integratedGain": 7.625514403292324,
+      "pairwiseGain": 7.625514403292318,
+      "error": 6.217248937900877e-15,
+      "maxGain": 0.4320987654320988,
+      "peakCapacity": 8
+    },
+    {
+      "hotel": "City Hotel",
+      "M": 109,
+      "integratedGain": 17.84362139917749,
+      "pairwiseGain": 17.84362139917662,
+      "error": 8.704148513061227e-13,
+      "maxGain": 0.6008230452674895,
+      "peakCapacity": 14
+    }
+  ],
+  "scenarios": [
+    {
+      "hotel": "Resort Hotel",
+      "cost": 2,
+      "capacity": 1,
+      "primary": false,
+      "chosenFraction": 0.5,
+      "chosenMethod": "hybrid-pool",
+      "incumbentMethod": "hybrid-pool",
+      "legacyMethod": "legacy-pool",
+      "validationGain": 0,
+      "testIncumbent": 0.9259259259259259,
+      "testCandidate": 0.9259259259259259,
+      "testLegacy": 0.9300411522633745,
+      "testOracle": 0.9711934156378601,
+      "delta": 0,
+      "block": {
+        "7": [
+          0,
+          0
+        ],
+        "14": [
+          0,
+          0
+        ],
+        "28": [
+          0,
+          0
+        ]
+      },
+      "designs": [
+        {
+          "f": 0,
+          "rich": 0,
+          "cheap": 56,
+          "method": "count-pool",
+          "validation": 0.9014925373134328,
+          "test": 0.9300411522633745
+        },
+        {
+          "f": 0.25,
+          "rich": 7,
+          "cheap": 42,
+          "method": "hybrid-pool",
+          "validation": 0.9134328358208955,
+          "test": 0.9300411522633745
+        },
+        {
+          "f": 0.5,
+          "rich": 14,
+          "cheap": 28,
+          "method": "hybrid-pool",
+          "validation": 0.9134328358208955,
+          "test": 0.9259259259259259
+        },
+        {
+          "f": 0.75,
+          "rich": 21,
+          "cheap": 14,
+          "method": "adapt-pool",
+          "validation": 0.9104477611940298,
+          "test": 0.9218106995884774
+        },
+        {
+          "f": 1,
+          "rich": 28,
+          "cheap": 0,
+          "method": "adapt-pool",
+          "validation": 0.9104477611940298,
+          "test": 0.9135802469135802
+        }
+      ]
+    },
+    {
+      "hotel": "Resort Hotel",
+      "cost": 2,
+      "capacity": 3,
+      "primary": false,
+      "chosenFraction": 0,
+      "chosenMethod": "count-pool",
+      "incumbentMethod": "count-pool",
+      "legacyMethod": "legacy-pool",
+      "validationGain": 0.008955223880597015,
+      "testIncumbent": 2.5185185185185186,
+      "testCandidate": 2.5020576131687244,
+      "testLegacy": 2.5473251028806585,
+      "testOracle": 2.769547325102881,
+      "delta": -0.01646090534979424,
+      "block": {
+        "7": [
+          -0.053497942386831275,
+          0.0205761316872428
+        ],
+        "14": [
+          -0.053497942386831275,
+          0.01646090534979424
+        ],
+        "28": [
+          -0.04526748971193416,
+          0.012345679012345678
+        ]
+      },
+      "designs": [
+        {
+          "f": 0,
+          "rich": 0,
+          "cheap": 56,
+          "method": "count-pool",
+          "validation": 2.5940298507462685,
+          "test": 2.5020576131687244
+        },
+        {
+          "f": 0.25,
+          "rich": 7,
+          "cheap": 42,
+          "method": "count-pool",
+          "validation": 2.591044776119403,
+          "test": 2.506172839506173
+        },
+        {
+          "f": 0.5,
+          "rich": 14,
+          "cheap": 28,
+          "method": "count-pool",
+          "validation": 2.5850746268656715,
+          "test": 2.5185185185185186
+        },
+        {
+          "f": 0.75,
+          "rich": 21,
+          "cheap": 14,
+          "method": "label-pool",
+          "validation": 2.5880597014925373,
+          "test": 2.4897119341563787
+        },
+        {
+          "f": 1,
+          "rich": 28,
+          "cheap": 0,
+          "method": "adapt-pool",
+          "validation": 2.5880597014925373,
+          "test": 2.5185185185185186
+        }
+      ]
+    },
+    {
+      "hotel": "Resort Hotel",
+      "cost": 2,
+      "capacity": 5,
+      "primary": false,
+      "chosenFraction": 0.25,
+      "chosenMethod": "adapt-pool",
+      "incumbentMethod": "adapt-pool",
+      "legacyMethod": "legacy-pool",
+      "validationGain": 0.020895522388059702,
+      "testIncumbent": 3.7736625514403292,
+      "testCandidate": 3.7818930041152266,
+      "testLegacy": 3.843621399176955,
+      "testOracle": 4.193415637860082,
+      "delta": 0.00823045267489712,
+      "block": {
+        "7": [
+          -0.024691358024691357,
+          0.0411522633744856
+        ],
+        "14": [
+          -0.0205761316872428,
+          0.03292181069958848
+        ],
+        "28": [
+          -0.012345679012345678,
+          0.03292181069958848
+        ]
+      },
+      "designs": [
+        {
+          "f": 0,
+          "rich": 0,
+          "cheap": 56,
+          "method": "count-pool",
+          "validation": 3.8895522388059702,
+          "test": 3.8106995884773665
+        },
+        {
+          "f": 0.25,
+          "rich": 7,
+          "cheap": 42,
+          "method": "adapt-pool",
+          "validation": 3.925373134328358,
+          "test": 3.7818930041152266
+        },
+        {
+          "f": 0.5,
+          "rich": 14,
+          "cheap": 28,
+          "method": "adapt-pool",
+          "validation": 3.9044776119402984,
+          "test": 3.7736625514403292
+        },
+        {
+          "f": 0.75,
+          "rich": 21,
+          "cheap": 14,
+          "method": "adapt-pool",
+          "validation": 3.9074626865671642,
+          "test": 3.7736625514403292
+        },
+        {
+          "f": 1,
+          "rich": 28,
+          "cheap": 0,
+          "method": "adapt-pool",
+          "validation": 3.91044776119403,
+          "test": 3.757201646090535
+        }
+      ]
+    },
+    {
+      "hotel": "Resort Hotel",
+      "cost": 2,
+      "capacity": 7,
+      "primary": false,
+      "chosenFraction": 1,
+      "chosenMethod": "hybrid-pool",
+      "incumbentMethod": "hybrid-pool",
+      "legacyMethod": "legacy-pool",
+      "validationGain": 0.041791044776119404,
+      "testIncumbent": 4.839506172839506,
+      "testCandidate": 4.8559670781893,
+      "testLegacy": 4.897119341563786,
+      "testOracle": 5.345679012345679,
+      "delta": 0.01646090534979424,
+      "block": {
+        "7": [
+          -0.03292181069958848,
+          0.06584362139917696
+        ],
+        "14": [
+          -0.03292181069958848,
+          0.06995884773662552
+        ],
+        "28": [
+          -0.03292181069958848,
+          0.06584362139917696
+        ]
+      },
+      "designs": [
+        {
+          "f": 0,
+          "rich": 0,
+          "cheap": 56,
+          "method": "count-pool",
+          "validation": 4.925373134328358,
+          "test": 4.872427983539095
+        },
+        {
+          "f": 0.25,
+          "rich": 7,
+          "cheap": 42,
+          "method": "hybrid-pool",
+          "validation": 4.928358208955224,
+          "test": 4.860082304526749
+        },
+        {
+          "f": 0.5,
+          "rich": 14,
+          "cheap": 28,
+          "method": "hybrid-pool",
+          "validation": 4.913432835820895,
+          "test": 4.839506172839506
+        },
+        {
+          "f": 0.75,
+          "rich": 21,
+          "cheap": 14,
+          "method": "hybrid-pool",
+          "validation": 4.928358208955224,
+          "test": 4.847736625514403
+        },
+        {
+          "f": 1,
+          "rich": 28,
+          "cheap": 0,
+          "method": "hybrid-pool",
+          "validation": 4.955223880597015,
+          "test": 4.8559670781893
+        }
+      ]
+    },
+    {
+      "hotel": "Resort Hotel",
+      "cost": 4,
+      "capacity": 1,
+      "primary": false,
+      "chosenFraction": 1,
+      "chosenMethod": "adapt-pool",
+      "incumbentMethod": "adapt-pool",
+      "legacyMethod": "legacy-pool",
+      "validationGain": 0.01791044776119403,
+      "testIncumbent": 0.9218106995884774,
+      "testCandidate": 0.8930041152263375,
+      "testLegacy": 0.9300411522633745,
+      "testOracle": 0.9711934156378601,
+      "delta": -0.02880658436213992,
+      "block": {
+        "7": [
+          -0.07818930041152264,
+          0.00823045267489712
+        ],
+        "14": [
+          -0.07818930041152264,
+          0.00411522633744856
+        ],
+        "28": [
+          -0.06995884773662552,
+          0
+        ]
+      },
+      "designs": [
+        {
+          "f": 0,
+          "rich": 0,
+          "cheap": 56,
+          "method": "count-pool",
+          "validation": 0.9014925373134328,
+          "test": 0.9300411522633745
+        },
+        {
+          "f": 0.25,
+          "rich": 3,
+          "cheap": 44,
+          "method": "hybrid-pool",
+          "validation": 0.9104477611940298,
+          "test": 0.9300411522633745
+        },
+        {
+          "f": 0.5,
+          "rich": 7,
+          "cheap": 28,
+          "method": "adapt-pool",
+          "validation": 0.9074626865671642,
+          "test": 0.9218106995884774
+        },
+        {
+          "f": 0.75,
+          "rich": 10,
+          "cheap": 16,
+          "method": "count-pool",
+          "validation": 0.9104477611940298,
+          "test": 0.9259259259259259
+        },
+        {
+          "f": 1,
+          "rich": 14,
+          "cheap": 0,
+          "method": "adapt-pool",
+          "validation": 0.9253731343283582,
+          "test": 0.8930041152263375
+        }
+      ]
+    },
+    {
+      "hotel": "Resort Hotel",
+      "cost": 4,
+      "capacity": 3,
+      "primary": true,
+      "chosenFraction": 0,
+      "chosenMethod": "count-pool",
+      "incumbentMethod": "adapt-pool",
+      "legacyMethod": "legacy-pool",
+      "validationGain": 0.011940298507462687,
+      "testIncumbent": 2.5185185185185186,
+      "testCandidate": 2.5020576131687244,
+      "testLegacy": 2.5473251028806585,
+      "testOracle": 2.769547325102881,
+      "delta": -0.01646090534979424,
+      "block": {
+        "7": [
+          -0.05761316872427984,
+          0.0205761316872428
+        ],
+        "14": [
+          -0.06172839506172839,
+          0.024691358024691357
+        ],
+        "28": [
+          -0.06172839506172839,
+          0.024691358024691357
+        ]
+      },
+      "designs": [
+        {
+          "f": 0,
+          "rich": 0,
+          "cheap": 56,
+          "method": "count-pool",
+          "validation": 2.5940298507462685,
+          "test": 2.5020576131687244
+        },
+        {
+          "f": 0.25,
+          "rich": 3,
+          "cheap": 44,
+          "method": "count-pool",
+          "validation": 2.5880597014925373,
+          "test": 2.5020576131687244
+        },
+        {
+          "f": 0.5,
+          "rich": 7,
+          "cheap": 28,
+          "method": "adapt-pool",
+          "validation": 2.582089552238806,
+          "test": 2.5185185185185186
+        },
+        {
+          "f": 0.75,
+          "rich": 10,
+          "cheap": 16,
+          "method": "hybrid-pool",
+          "validation": 2.573134328358209,
+          "test": 2.51440329218107
+        },
+        {
+          "f": 1,
+          "rich": 14,
+          "cheap": 0,
+          "method": "adapt-pool",
+          "validation": 2.5761194029850745,
+          "test": 2.4979423868312756
+        }
+      ]
+    },
+    {
+      "hotel": "Resort Hotel",
+      "cost": 4,
+      "capacity": 5,
+      "primary": false,
+      "chosenFraction": 0.5,
+      "chosenMethod": "adapt-pool",
+      "incumbentMethod": "adapt-pool",
+      "legacyMethod": "legacy-pool",
+      "validationGain": 0,
+      "testIncumbent": 3.7983539094650207,
+      "testCandidate": 3.7983539094650207,
+      "testLegacy": 3.843621399176955,
+      "testOracle": 4.193415637860082,
+      "delta": 0,
+      "block": {
+        "7": [
+          0,
+          0
+        ],
+        "14": [
+          0,
+          0
+        ],
+        "28": [
+          0,
+          0
+        ]
+      },
+      "designs": [
+        {
+          "f": 0,
+          "rich": 0,
+          "cheap": 56,
+          "method": "count-pool",
+          "validation": 3.8895522388059702,
+          "test": 3.8106995884773665
+        },
+        {
+          "f": 0.25,
+          "rich": 3,
+          "cheap": 44,
+          "method": "adapt-pool",
+          "validation": 3.901492537313433,
+          "test": 3.7983539094650207
+        },
+        {
+          "f": 0.5,
+          "rich": 7,
+          "cheap": 28,
+          "method": "adapt-pool",
+          "validation": 3.9074626865671642,
+          "test": 3.7983539094650207
+        },
+        {
+          "f": 0.75,
+          "rich": 10,
+          "cheap": 16,
+          "method": "hybrid-pool",
+          "validation": 3.8985074626865672,
+          "test": 3.769547325102881
+        },
+        {
+          "f": 1,
+          "rich": 14,
+          "cheap": 0,
+          "method": "count-pool",
+          "validation": 3.8716417910447762,
+          "test": 3.7325102880658436
+        }
+      ]
+    },
+    {
+      "hotel": "Resort Hotel",
+      "cost": 4,
+      "capacity": 7,
+      "primary": false,
+      "chosenFraction": 0.75,
+      "chosenMethod": "adapt-pool",
+      "incumbentMethod": "hybrid-pool",
+      "legacyMethod": "legacy-pool",
+      "validationGain": 0.03582089552238806,
+      "testIncumbent": 4.851851851851852,
+      "testCandidate": 4.864197530864198,
+      "testLegacy": 4.897119341563786,
+      "testOracle": 5.345679012345679,
+      "delta": 0.012345679012345678,
+      "block": {
+        "7": [
+          -0.03292181069958848,
+          0.05761316872427984
+        ],
+        "14": [
+          -0.037037037037037035,
+          0.05761316872427984
+        ],
+        "28": [
+          -0.0411522633744856,
+          0.06584362139917696
+        ]
+      },
+      "designs": [
+        {
+          "f": 0,
+          "rich": 0,
+          "cheap": 56,
+          "method": "count-pool",
+          "validation": 4.925373134328358,
+          "test": 4.872427983539095
+        },
+        {
+          "f": 0.25,
+          "rich": 3,
+          "cheap": 44,
+          "method": "hybrid-dow",
+          "validation": 4.931343283582089,
+          "test": 4.8765432098765435
+        },
+        {
+          "f": 0.5,
+          "rich": 7,
+          "cheap": 28,
+          "method": "hybrid-pool",
+          "validation": 4.922388059701492,
+          "test": 4.851851851851852
+        },
+        {
+          "f": 0.75,
+          "rich": 10,
+          "cheap": 16,
+          "method": "adapt-pool",
+          "validation": 4.95820895522388,
+          "test": 4.864197530864198
+        },
+        {
+          "f": 1,
+          "rich": 14,
+          "cheap": 0,
+          "method": "hybrid-pool",
+          "validation": 4.919402985074627,
+          "test": 4.761316872427984
+        }
+      ]
+    },
+    {
+      "hotel": "Resort Hotel",
+      "cost": 8,
+      "capacity": 1,
+      "primary": false,
+      "chosenFraction": 0.75,
+      "chosenMethod": "hybrid-pool",
+      "incumbentMethod": "count-pool",
+      "legacyMethod": "legacy-pool",
+      "validationGain": 0.01791044776119403,
+      "testIncumbent": 0.9176954732510288,
+      "testCandidate": 0.9176954732510288,
+      "testLegacy": 0.9300411522633745,
+      "testOracle": 0.9711934156378601,
+      "delta": 0,
+      "block": {
+        "7": [
+          -0.01646090534979424,
+          0.01646090534979424
+        ],
+        "14": [
+          -0.012345679012345678,
+          0.012345679012345678
+        ],
+        "28": [
+          -0.00823045267489712,
+          0.00823045267489712
+        ]
+      },
+      "designs": [
+        {
+          "f": 0,
+          "rich": 0,
+          "cheap": 56,
+          "method": "count-pool",
+          "validation": 0.9014925373134328,
+          "test": 0.9300411522633745
+        },
+        {
+          "f": 0.25,
+          "rich": 1,
+          "cheap": 48,
+          "method": "count-pool",
+          "validation": 0.9044776119402985,
+          "test": 0.9300411522633745
+        },
+        {
+          "f": 0.5,
+          "rich": 3,
+          "cheap": 32,
+          "method": "count-pool",
+          "validation": 0.9044776119402985,
+          "test": 0.9176954732510288
+        },
+        {
+          "f": 0.75,
+          "rich": 5,
+          "cheap": 16,
+          "method": "hybrid-pool",
+          "validation": 0.9223880597014925,
+          "test": 0.9176954732510288
+        },
+        {
+          "f": 1,
+          "rich": 7,
+          "cheap": 0,
+          "method": "adapt-pool",
+          "validation": 0.9134328358208955,
+          "test": 0.8683127572016461
+        }
+      ]
+    },
+    {
+      "hotel": "Resort Hotel",
+      "cost": 8,
+      "capacity": 3,
+      "primary": false,
+      "chosenFraction": 0,
+      "chosenMethod": "count-pool",
+      "incumbentMethod": "count-pool",
+      "legacyMethod": "legacy-pool",
+      "validationGain": 0.020895522388059702,
+      "testIncumbent": 2.522633744855967,
+      "testCandidate": 2.5020576131687244,
+      "testLegacy": 2.5473251028806585,
+      "testOracle": 2.769547325102881,
+      "delta": -0.0205761316872428,
+      "block": {
+        "7": [
+          -0.06995884773662552,
+          0.0205761316872428
+        ],
+        "14": [
+          -0.06584362139917696,
+          0.024691358024691357
+        ],
+        "28": [
+          -0.06172839506172839,
+          0.0205761316872428
+        ]
+      },
+      "designs": [
+        {
+          "f": 0,
+          "rich": 0,
+          "cheap": 56,
+          "method": "count-pool",
+          "validation": 2.5940298507462685,
+          "test": 2.5020576131687244
+        },
+        {
+          "f": 0.25,
+          "rich": 1,
+          "cheap": 48,
+          "method": "count-pool",
+          "validation": 2.591044776119403,
+          "test": 2.506172839506173
+        },
+        {
+          "f": 0.5,
+          "rich": 3,
+          "cheap": 32,
+          "method": "count-pool",
+          "validation": 2.573134328358209,
+          "test": 2.522633744855967
+        },
+        {
+          "f": 0.75,
+          "rich": 5,
+          "cheap": 16,
+          "method": "hybrid-pool",
+          "validation": 2.564179104477612,
+          "test": 2.5020576131687244
+        },
+        {
+          "f": 1,
+          "rich": 7,
+          "cheap": 0,
+          "method": "hybrid-pool",
+          "validation": 2.5194029850746267,
+          "test": 2.3909465020576133
+        }
+      ]
+    },
+    {
+      "hotel": "Resort Hotel",
+      "cost": 8,
+      "capacity": 5,
+      "primary": false,
+      "chosenFraction": 0.25,
+      "chosenMethod": "adapt-pool",
+      "incumbentMethod": "hybrid-pool",
+      "legacyMethod": "legacy-pool",
+      "validationGain": 0.008955223880597015,
+      "testIncumbent": 3.7777777777777777,
+      "testCandidate": 3.786008230452675,
+      "testLegacy": 3.843621399176955,
+      "testOracle": 4.193415637860082,
+      "delta": 0.00823045267489712,
+      "block": {
+        "7": [
+          -0.04938271604938271,
+          0.06995884773662552
+        ],
+        "14": [
+          -0.05761316872427984,
+          0.07407407407407407
+        ],
+        "28": [
+          -0.05761316872427984,
+          0.07818930041152264
+        ]
+      },
+      "designs": [
+        {
+          "f": 0,
+          "rich": 0,
+          "cheap": 56,
+          "method": "count-pool",
+          "validation": 3.8895522388059702,
+          "test": 3.8106995884773665
+        },
+        {
+          "f": 0.25,
+          "rich": 1,
+          "cheap": 48,
+          "method": "adapt-pool",
+          "validation": 3.9074626865671642,
+          "test": 3.786008230452675
+        },
+        {
+          "f": 0.5,
+          "rich": 3,
+          "cheap": 32,
+          "method": "hybrid-pool",
+          "validation": 3.8985074626865672,
+          "test": 3.7777777777777777
+        },
+        {
+          "f": 0.75,
+          "rich": 5,
+          "cheap": 16,
+          "method": "adapt-dow",
+          "validation": 3.8955223880597014,
+          "test": 3.7448559670781894
+        },
+        {
+          "f": 1,
+          "rich": 7,
+          "cheap": 0,
+          "method": "adapt-dow",
+          "validation": 3.8567164179104476,
+          "test": 3.728395061728395
+        }
+      ]
+    },
+    {
+      "hotel": "Resort Hotel",
+      "cost": 8,
+      "capacity": 7,
+      "primary": false,
+      "chosenFraction": 0.75,
+      "chosenMethod": "hybrid-pool",
+      "incumbentMethod": "count-pool",
+      "legacyMethod": "legacy-pool",
+      "validationGain": 0.026865671641791045,
+      "testIncumbent": 4.8353909465020575,
+      "testCandidate": 4.814814814814815,
+      "testLegacy": 4.897119341563786,
+      "testOracle": 5.345679012345679,
+      "delta": -0.0205761316872428,
+      "block": {
+        "7": [
+          -0.07818930041152264,
+          0.037037037037037035
+        ],
+        "14": [
+          -0.07818930041152264,
+          0.037037037037037035
+        ],
+        "28": [
+          -0.0823045267489712,
+          0.04938271604938271
+        ]
+      },
+      "designs": [
+        {
+          "f": 0,
+          "rich": 0,
+          "cheap": 56,
+          "method": "count-pool",
+          "validation": 4.925373134328358,
+          "test": 4.872427983539095
+        },
+        {
+          "f": 0.25,
+          "rich": 1,
+          "cheap": 48,
+          "method": "count-pool",
+          "validation": 4.925373134328358,
+          "test": 4.847736625514403
+        },
+        {
+          "f": 0.5,
+          "rich": 3,
+          "cheap": 32,
+          "method": "count-pool",
+          "validation": 4.919402985074627,
+          "test": 4.8353909465020575
+        },
+        {
+          "f": 0.75,
+          "rich": 5,
+          "cheap": 16,
+          "method": "hybrid-pool",
+          "validation": 4.946268656716418,
+          "test": 4.814814814814815
+        },
+        {
+          "f": 1,
+          "rich": 7,
+          "cheap": 0,
+          "method": "hybrid-pool",
+          "validation": 4.874626865671642,
+          "test": 4.707818930041152
+        }
+      ]
+    },
+    {
+      "hotel": "City Hotel",
+      "cost": 2,
+      "capacity": 1,
+      "primary": false,
+      "chosenFraction": 0.5,
+      "chosenMethod": "count-pool",
+      "incumbentMethod": "count-pool",
+      "legacyMethod": "legacy-pool",
+      "validationGain": 0,
+      "testIncumbent": 0.9794238683127572,
+      "testCandidate": 0.9794238683127572,
+      "testLegacy": 0.9465020576131687,
+      "testOracle": 1,
+      "delta": 0,
+      "block": {
+        "7": [
+          0,
+          0
+        ],
+        "14": [
+          0,
+          0
+        ],
+        "28": [
+          0,
+          0
+        ]
+      },
+      "designs": [
+        {
+          "f": 0,
+          "rich": 0,
+          "cheap": 56,
+          "method": "count-pool",
+          "validation": 0.9671641791044776,
+          "test": 0.9876543209876543
+        },
+        {
+          "f": 0.25,
+          "rich": 7,
+          "cheap": 42,
+          "method": "count-pool",
+          "validation": 0.9671641791044776,
+          "test": 0.9876543209876543
+        },
+        {
+          "f": 0.5,
+          "rich": 14,
+          "cheap": 28,
+          "method": "count-pool",
+          "validation": 0.9671641791044776,
+          "test": 0.9794238683127572
+        },
+        {
+          "f": 0.75,
+          "rich": 21,
+          "cheap": 14,
+          "method": "count-pool",
+          "validation": 0.9611940298507463,
+          "test": 0.9835390946502057
+        },
+        {
+          "f": 1,
+          "rich": 28,
+          "cheap": 0,
+          "method": "count-pool",
+          "validation": 0.9552238805970149,
+          "test": 0.9753086419753086
+        }
+      ]
+    },
+    {
+      "hotel": "City Hotel",
+      "cost": 2,
+      "capacity": 6,
+      "primary": false,
+      "chosenFraction": 0.75,
+      "chosenMethod": "adapt-dow",
+      "incumbentMethod": "adapt-dow",
+      "legacyMethod": "legacy-dow",
+      "validationGain": 0.0029850746268656717,
+      "testIncumbent": 5.2181069958847734,
+      "testCandidate": 5.238683127572016,
+      "testLegacy": 5.127572016460905,
+      "testOracle": 5.650205761316872,
+      "delta": 0.0205761316872428,
+      "block": {
+        "7": [
+          -0.01646090534979424,
+          0.06172839506172839
+        ],
+        "14": [
+          -0.01646090534979424,
+          0.05761316872427984
+        ],
+        "28": [
+          -0.012345679012345678,
+          0.053497942386831275
+        ]
+      },
+      "designs": [
+        {
+          "f": 0,
+          "rich": 0,
+          "cheap": 56,
+          "method": "count-dow",
+          "validation": 5.259701492537314,
+          "test": 5.255144032921811
+        },
+        {
+          "f": 0.25,
+          "rich": 7,
+          "cheap": 42,
+          "method": "hybrid-dow",
+          "validation": 5.280597014925373,
+          "test": 5.2181069958847734
+        },
+        {
+          "f": 0.5,
+          "rich": 14,
+          "cheap": 28,
+          "method": "adapt-dow",
+          "validation": 5.304477611940299,
+          "test": 5.2181069958847734
+        },
+        {
+          "f": 0.75,
+          "rich": 21,
+          "cheap": 14,
+          "method": "adapt-dow",
+          "validation": 5.307462686567164,
+          "test": 5.238683127572016
+        },
+        {
+          "f": 1,
+          "rich": 28,
+          "cheap": 0,
+          "method": "adapt-dow",
+          "validation": 5.28955223880597,
+          "test": 5.2592592592592595
+        }
+      ]
+    },
+    {
+      "hotel": "City Hotel",
+      "cost": 2,
+      "capacity": 9,
+      "primary": false,
+      "chosenFraction": 0.75,
+      "chosenMethod": "hybrid-dow",
+      "incumbentMethod": "adapt-dow",
+      "legacyMethod": "legacy-pool",
+      "validationGain": 0.014925373134328358,
+      "testIncumbent": 7.139917695473251,
+      "testCandidate": 7.111111111111111,
+      "testLegacy": 7.012345679012346,
+      "testOracle": 7.695473251028806,
+      "delta": -0.02880658436213992,
+      "block": {
+        "7": [
+          -0.08641975308641975,
+          0.024691358024691357
+        ],
+        "14": [
+          -0.07818930041152264,
+          0.0205761316872428
+        ],
+        "28": [
+          -0.07818930041152264,
+          0.01646090534979424
+        ]
+      },
+      "designs": [
+        {
+          "f": 0,
+          "rich": 0,
+          "cheap": 56,
+          "method": "count-dow",
+          "validation": 7.2656716417910445,
+          "test": 7.1193415637860085
+        },
+        {
+          "f": 0.25,
+          "rich": 7,
+          "cheap": 42,
+          "method": "hybrid-dow",
+          "validation": 7.2835820895522385,
+          "test": 7.094650205761317
+        },
+        {
+          "f": 0.5,
+          "rich": 14,
+          "cheap": 28,
+          "method": "adapt-dow",
+          "validation": 7.3104477611940295,
+          "test": 7.139917695473251
+        },
+        {
+          "f": 0.75,
+          "rich": 21,
+          "cheap": 14,
+          "method": "hybrid-dow",
+          "validation": 7.325373134328358,
+          "test": 7.111111111111111
+        },
+        {
+          "f": 1,
+          "rich": 28,
+          "cheap": 0,
+          "method": "adapt-dow",
+          "validation": 7.313432835820896,
+          "test": 7.1440329218107
+        }
+      ]
+    },
+    {
+      "hotel": "City Hotel",
+      "cost": 2,
+      "capacity": 17,
+      "primary": false,
+      "chosenFraction": 1,
+      "chosenMethod": "adapt-dow",
+      "incumbentMethod": "adapt-pool",
+      "legacyMethod": "legacy-pool",
+      "validationGain": 0.014925373134328358,
+      "testIncumbent": 9.868312757201647,
+      "testCandidate": 9.88888888888889,
+      "testLegacy": 9.460905349794238,
+      "testOracle": 10.497942386831276,
+      "delta": 0.0205761316872428,
+      "block": {
+        "7": [
+          -0.037037037037037035,
+          0.07818930041152264
+        ],
+        "14": [
+          -0.0411522633744856,
+          0.0823045267489712
+        ],
+        "28": [
+          -0.037037037037037035,
+          0.07407407407407407
+        ]
+      },
+      "designs": [
+        {
+          "f": 0,
+          "rich": 0,
+          "cheap": 56,
+          "method": "count-dow",
+          "validation": 10.346268656716418,
+          "test": 9.872427983539094
+        },
+        {
+          "f": 0.25,
+          "rich": 7,
+          "cheap": 42,
+          "method": "hybrid-dow",
+          "validation": 10.373134328358208,
+          "test": 9.860082304526749
+        },
+        {
+          "f": 0.5,
+          "rich": 14,
+          "cheap": 28,
+          "method": "adapt-pool",
+          "validation": 10.397014925373135,
+          "test": 9.868312757201647
+        },
+        {
+          "f": 0.75,
+          "rich": 21,
+          "cheap": 14,
+          "method": "label-dow",
+          "validation": 10.382089552238806,
+          "test": 9.843621399176955
+        },
+        {
+          "f": 1,
+          "rich": 28,
+          "cheap": 0,
+          "method": "adapt-dow",
+          "validation": 10.411940298507462,
+          "test": 9.88888888888889
+        }
+      ]
+    },
+    {
+      "hotel": "City Hotel",
+      "cost": 4,
+      "capacity": 1,
+      "primary": false,
+      "chosenFraction": 0.25,
+      "chosenMethod": "label-pool",
+      "incumbentMethod": "label-pool",
+      "legacyMethod": "legacy-pool",
+      "validationGain": 0.005970149253731343,
+      "testIncumbent": 0.9876543209876543,
+      "testCandidate": 0.9876543209876543,
+      "testLegacy": 0.9465020576131687,
+      "testOracle": 1,
+      "delta": 0,
+      "block": {
+        "7": [
+          0,
+          0
+        ],
+        "14": [
+          0,
+          0
+        ],
+        "28": [
+          0,
+          0
+        ]
+      },
+      "designs": [
+        {
+          "f": 0,
+          "rich": 0,
+          "cheap": 56,
+          "method": "count-pool",
+          "validation": 0.9671641791044776,
+          "test": 0.9876543209876543
+        },
+        {
+          "f": 0.25,
+          "rich": 3,
+          "cheap": 44,
+          "method": "label-pool",
+          "validation": 0.9701492537313433,
+          "test": 0.9876543209876543
+        },
+        {
+          "f": 0.5,
+          "rich": 7,
+          "cheap": 28,
+          "method": "label-pool",
+          "validation": 0.9641791044776119,
+          "test": 0.9876543209876543
+        },
+        {
+          "f": 0.75,
+          "rich": 10,
+          "cheap": 16,
+          "method": "count-pool",
+          "validation": 0.9552238805970149,
+          "test": 0.9753086419753086
+        },
+        {
+          "f": 1,
+          "rich": 14,
+          "cheap": 0,
+          "method": "adapt-pool",
+          "validation": 0.9582089552238806,
+          "test": 0.9711934156378601
+        }
+      ]
+    },
+    {
+      "hotel": "City Hotel",
+      "cost": 4,
+      "capacity": 6,
+      "primary": true,
+      "chosenFraction": 0.5,
+      "chosenMethod": "hybrid-dow",
+      "incumbentMethod": "hybrid-dow",
+      "legacyMethod": "legacy-dow",
+      "validationGain": 0,
+      "testIncumbent": 5.2139917695473255,
+      "testCandidate": 5.2139917695473255,
+      "testLegacy": 5.127572016460905,
+      "testOracle": 5.650205761316872,
+      "delta": 0,
+      "block": {
+        "7": [
+          0,
+          0
+        ],
+        "14": [
+          0,
+          0
+        ],
+        "28": [
+          0,
+          0
+        ]
+      },
+      "designs": [
+        {
+          "f": 0,
+          "rich": 0,
+          "cheap": 56,
+          "method": "count-dow",
+          "validation": 5.259701492537314,
+          "test": 5.255144032921811
+        },
+        {
+          "f": 0.25,
+          "rich": 3,
+          "cheap": 44,
+          "method": "hybrid-dow",
+          "validation": 5.2925373134328355,
+          "test": 5.234567901234568
+        },
+        {
+          "f": 0.5,
+          "rich": 7,
+          "cheap": 28,
+          "method": "hybrid-dow",
+          "validation": 5.307462686567164,
+          "test": 5.2139917695473255
+        },
+        {
+          "f": 0.75,
+          "rich": 10,
+          "cheap": 16,
+          "method": "count-dow",
+          "validation": 5.262686567164179,
+          "test": 5.2139917695473255
+        },
+        {
+          "f": 1,
+          "rich": 14,
+          "cheap": 0,
+          "method": "hybrid-pool",
+          "validation": 5.2477611940298505,
+          "test": 5.152263374485597
+        }
+      ]
+    },
+    {
+      "hotel": "City Hotel",
+      "cost": 4,
+      "capacity": 9,
+      "primary": false,
+      "chosenFraction": 0.25,
+      "chosenMethod": "adapt-dow",
+      "incumbentMethod": "hybrid-dow",
+      "legacyMethod": "legacy-pool",
+      "validationGain": 0.0029850746268656717,
+      "testIncumbent": 7.1234567901234565,
+      "testCandidate": 7.1193415637860085,
+      "testLegacy": 7.012345679012346,
+      "testOracle": 7.695473251028806,
+      "delta": -0.00411522633744856,
+      "block": {
+        "7": [
+          -0.06584362139917696,
+          0.05761316872427984
+        ],
+        "14": [
+          -0.06995884773662552,
+          0.06172839506172839
+        ],
+        "28": [
+          -0.06995884773662552,
+          0.06172839506172839
+        ]
+      },
+      "designs": [
+        {
+          "f": 0,
+          "rich": 0,
+          "cheap": 56,
+          "method": "count-dow",
+          "validation": 7.2656716417910445,
+          "test": 7.1193415637860085
+        },
+        {
+          "f": 0.25,
+          "rich": 3,
+          "cheap": 44,
+          "method": "adapt-dow",
+          "validation": 7.286567164179105,
+          "test": 7.1193415637860085
+        },
+        {
+          "f": 0.5,
+          "rich": 7,
+          "cheap": 28,
+          "method": "hybrid-dow",
+          "validation": 7.2835820895522385,
+          "test": 7.1234567901234565
+        },
+        {
+          "f": 0.75,
+          "rich": 10,
+          "cheap": 16,
+          "method": "adapt-dow",
+          "validation": 7.280597014925373,
+          "test": 7.090534979423868
+        },
+        {
+          "f": 1,
+          "rich": 14,
+          "cheap": 0,
+          "method": "adapt-dow",
+          "validation": 7.2298507462686565,
+          "test": 7.0699588477366255
+        }
+      ]
+    },
+    {
+      "hotel": "City Hotel",
+      "cost": 4,
+      "capacity": 17,
+      "primary": false,
+      "chosenFraction": 0.75,
+      "chosenMethod": "adapt-dow",
+      "incumbentMethod": "count-dow",
+      "legacyMethod": "legacy-pool",
+      "validationGain": 0.04477611940298507,
+      "testIncumbent": 9.8559670781893,
+      "testCandidate": 9.851851851851851,
+      "testLegacy": 9.460905349794238,
+      "testOracle": 10.497942386831276,
+      "delta": -0.00411522633744856,
+      "block": {
+        "7": [
+          -0.0823045267489712,
+          0.06584362139917696
+        ],
+        "14": [
+          -0.07818930041152264,
+          0.06584362139917696
+        ],
+        "28": [
+          -0.08641975308641975,
+          0.07818930041152264
+        ]
+      },
+      "designs": [
+        {
+          "f": 0,
+          "rich": 0,
+          "cheap": 56,
+          "method": "count-dow",
+          "validation": 10.346268656716418,
+          "test": 9.872427983539094
+        },
+        {
+          "f": 0.25,
+          "rich": 3,
+          "cheap": 44,
+          "method": "count-dow",
+          "validation": 10.361194029850747,
+          "test": 9.868312757201647
+        },
+        {
+          "f": 0.5,
+          "rich": 7,
+          "cheap": 28,
+          "method": "count-dow",
+          "validation": 10.355223880597014,
+          "test": 9.8559670781893
+        },
+        {
+          "f": 0.75,
+          "rich": 10,
+          "cheap": 16,
+          "method": "adapt-dow",
+          "validation": 10.4,
+          "test": 9.851851851851851
+        },
+        {
+          "f": 1,
+          "rich": 14,
+          "cheap": 0,
+          "method": "adapt-pool",
+          "validation": 10.382089552238806,
+          "test": 9.8559670781893
+        }
+      ]
+    },
+    {
+      "hotel": "City Hotel",
+      "cost": 8,
+      "capacity": 1,
+      "primary": false,
+      "chosenFraction": 0,
+      "chosenMethod": "count-pool",
+      "incumbentMethod": "count-pool",
+      "legacyMethod": "legacy-pool",
+      "validationGain": 0.005970149253731343,
+      "testIncumbent": 0.9835390946502057,
+      "testCandidate": 0.9876543209876543,
+      "testLegacy": 0.9465020576131687,
+      "testOracle": 1,
+      "delta": 0.00411522633744856,
+      "block": {
+        "7": [
+          0,
+          0.012345679012345678
+        ],
+        "14": [
+          0,
+          0.012345679012345678
+        ],
+        "28": [
+          0,
+          0.012345679012345678
+        ]
+      },
+      "designs": [
+        {
+          "f": 0,
+          "rich": 0,
+          "cheap": 56,
+          "method": "count-pool",
+          "validation": 0.9671641791044776,
+          "test": 0.9876543209876543
+        },
+        {
+          "f": 0.25,
+          "rich": 1,
+          "cheap": 48,
+          "method": "count-pool",
+          "validation": 0.9671641791044776,
+          "test": 0.9876543209876543
+        },
+        {
+          "f": 0.5,
+          "rich": 3,
+          "cheap": 32,
+          "method": "count-pool",
+          "validation": 0.9611940298507463,
+          "test": 0.9835390946502057
+        },
+        {
+          "f": 0.75,
+          "rich": 5,
+          "cheap": 16,
+          "method": "label-pool",
+          "validation": 0.9582089552238806,
+          "test": 0.9835390946502057
+        },
+        {
+          "f": 1,
+          "rich": 7,
+          "cheap": 0,
+          "method": "count-pool",
+          "validation": 0.9582089552238806,
+          "test": 0.9753086419753086
+        }
+      ]
+    },
+    {
+      "hotel": "City Hotel",
+      "cost": 8,
+      "capacity": 6,
+      "primary": false,
+      "chosenFraction": 0.5,
+      "chosenMethod": "adapt-dow",
+      "incumbentMethod": "adapt-dow",
+      "legacyMethod": "legacy-dow",
+      "validationGain": 0,
+      "testIncumbent": 5.226337448559671,
+      "testCandidate": 5.226337448559671,
+      "testLegacy": 5.127572016460905,
+      "testOracle": 5.650205761316872,
+      "delta": 0,
+      "block": {
+        "7": [
+          0,
+          0
+        ],
+        "14": [
+          0,
+          0
+        ],
+        "28": [
+          0,
+          0
+        ]
+      },
+      "designs": [
+        {
+          "f": 0,
+          "rich": 0,
+          "cheap": 56,
+          "method": "count-dow",
+          "validation": 5.259701492537314,
+          "test": 5.255144032921811
+        },
+        {
+          "f": 0.25,
+          "rich": 1,
+          "cheap": 48,
+          "method": "adapt-dow",
+          "validation": 5.268656716417911,
+          "test": 5.234567901234568
+        },
+        {
+          "f": 0.5,
+          "rich": 3,
+          "cheap": 32,
+          "method": "adapt-dow",
+          "validation": 5.2925373134328355,
+          "test": 5.226337448559671
+        },
+        {
+          "f": 0.75,
+          "rich": 5,
+          "cheap": 16,
+          "method": "adapt-pool",
+          "validation": 5.262686567164179,
+          "test": 5.226337448559671
+        },
+        {
+          "f": 1,
+          "rich": 7,
+          "cheap": 0,
+          "method": "count-pool",
+          "validation": 5.205970149253731,
+          "test": 5.181069958847736
+        }
+      ]
+    },
+    {
+      "hotel": "City Hotel",
+      "cost": 8,
+      "capacity": 9,
+      "primary": false,
+      "chosenFraction": 0.5,
+      "chosenMethod": "hybrid-dow",
+      "incumbentMethod": "hybrid-dow",
+      "legacyMethod": "legacy-pool",
+      "validationGain": 0,
+      "testIncumbent": 7.135802469135802,
+      "testCandidate": 7.135802469135802,
+      "testLegacy": 7.012345679012346,
+      "testOracle": 7.695473251028806,
+      "delta": 0,
+      "block": {
+        "7": [
+          0,
+          0
+        ],
+        "14": [
+          0,
+          0
+        ],
+        "28": [
+          0,
+          0
+        ]
+      },
+      "designs": [
+        {
+          "f": 0,
+          "rich": 0,
+          "cheap": 56,
+          "method": "count-dow",
+          "validation": 7.2656716417910445,
+          "test": 7.1193415637860085
+        },
+        {
+          "f": 0.25,
+          "rich": 1,
+          "cheap": 48,
+          "method": "adapt-dow",
+          "validation": 7.259701492537314,
+          "test": 7.106995884773663
+        },
+        {
+          "f": 0.5,
+          "rich": 3,
+          "cheap": 32,
+          "method": "hybrid-dow",
+          "validation": 7.268656716417911,
+          "test": 7.135802469135802
+        },
+        {
+          "f": 0.75,
+          "rich": 5,
+          "cheap": 16,
+          "method": "adapt-dow",
+          "validation": 7.2656716417910445,
+          "test": 7.08641975308642
+        },
+        {
+          "f": 1,
+          "rich": 7,
+          "cheap": 0,
+          "method": "adapt-pool",
+          "validation": 7.149253731343284,
+          "test": 7.032921810699588
+        }
+      ]
+    },
+    {
+      "hotel": "City Hotel",
+      "cost": 8,
+      "capacity": 17,
+      "primary": false,
+      "chosenFraction": 0.75,
+      "chosenMethod": "adapt-dow",
+      "incumbentMethod": "count-dow",
+      "legacyMethod": "legacy-pool",
+      "validationGain": 0.050746268656716415,
+      "testIncumbent": 9.8559670781893,
+      "testCandidate": 9.860082304526749,
+      "testLegacy": 9.460905349794238,
+      "testOracle": 10.497942386831276,
+      "delta": 0.00411522633744856,
+      "block": {
+        "7": [
+          -0.07407407407407407,
+          0.0823045267489712
+        ],
+        "14": [
+          -0.07818930041152264,
+          0.08641975308641975
+        ],
+        "28": [
+          -0.09053497942386832,
+          0.09053497942386832
+        ]
+      },
+      "designs": [
+        {
+          "f": 0,
+          "rich": 0,
+          "cheap": 56,
+          "method": "count-dow",
+          "validation": 10.346268656716418,
+          "test": 9.872427983539094
+        },
+        {
+          "f": 0.25,
+          "rich": 1,
+          "cheap": 48,
+          "method": "count-pool",
+          "validation": 10.361194029850747,
+          "test": 9.893004115226338
+        },
+        {
+          "f": 0.5,
+          "rich": 3,
+          "cheap": 32,
+          "method": "count-dow",
+          "validation": 10.355223880597014,
+          "test": 9.8559670781893
+        },
+        {
+          "f": 0.75,
+          "rich": 5,
+          "cheap": 16,
+          "method": "adapt-dow",
+          "validation": 10.405970149253731,
+          "test": 9.860082304526749
+        },
+        {
+          "f": 1,
+          "rich": 7,
+          "cheap": 0,
+          "method": "adapt-pool",
+          "validation": 10.304477611940298,
+          "test": 9.843621399176955
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "scenarios": 24,
+    "changed": 18,
+    "positive": 8,
+    "negative": 8,
+    "zero": 8,
+    "meanDelta": -0.0018861454046639233
+  }
+}
