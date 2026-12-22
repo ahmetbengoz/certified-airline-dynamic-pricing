@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite this version of the research software."
 type: software
 title: "Bounding the value of perfect demand information from partially linked records in capacity allocation — research software"
-version: 0.22.0
+version: 0.22.1
 authors:
   - family-names: "Bengöz"
     given-names: "Ahmet"
