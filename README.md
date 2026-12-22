@@ -1,6 +1,27 @@
-# Buying new measurements or improving the current rule? Bounding the fee for a change in demand data
+# Selecting a demand-measurement mix for capacity-constrained pricing: fee and allocation certificates
 
-Research code, aggregate data, and reproduction materials for an auditable procurement screen that compares a changed measurement feed against the robust guarantee attainable by retuning the incumbent. The screen distinguishes economic exclusion from unresolved computation and bounds the value of resolving an open quote.
+Research software and aggregate inputs for demand-record allocation in capacity-constrained service pricing. The framework compares alternative measurement mixes with a freely retuned incumbent and distinguishes fee coverage, exclusion, and unresolved decisions from certification of an optimal allocation.
+
+## Reproduction archive — v0.21.0
+
+Download `replication-v0.21.0.zip` at the corresponding release tag, extract it, and consult `v21/README.md`. From the extracted archive root:
+
+```bash
+python -m pip install -r v14/requirements.txt
+python v21/menu_audit.py --out regenerated/v21
+```
+
+Archive SHA-256: `6a2f44fd7d8216566215ff1f342e39a9dde83174688e1c0857d8a2ed1f7e76f2`.
+
+The archive contains 78 files, including the versioned baseline dependencies, archived score bounds, tariff-frontier calculations, optimal-allocation candidate sets, uniqueness tests, interval-box regret analysis, and reference outputs.
+
+At equal record prices and a hypothetical ten-cent change fee per two-departure episode, 42 of 284 modeled fare grids cover the fee under eight demand laws, of which 32 certify a unique optimal changed allocation. Under seventeen laws, four grids cover the fee and none certifies a unique optimal changed allocation. Across the entire relative record-price band from minus to plus half a US cent, 170 and 206 grids, respectively, are certified for exclusion.
+
+The audit checks 3,408 grid-tariff combinations and 1,000 seeded interval-box regret examples. These are computations from archived aggregate bounds, not new pricing optimizations or field data. Tariffs are illustrative; unequal tariffs include cost substitution. Candidate sets are outer sets of possible optima, and interval-box regret can be conservative when true scores are dependent. Original third-party source archives are not redistributed. The modeled receipts are not observed airline profits.
+
+## Previous published release — v0.20.0
+
+[Archived release and version DOI](https://doi.org/10.5281/zenodo.25322019)
 
 ## Reproduction archive — v0.20.0
 
