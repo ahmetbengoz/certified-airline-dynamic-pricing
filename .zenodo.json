@@ -1,8 +1,8 @@
 {
-  "title": "Selecting a demand-measurement mix for capacity-constrained pricing: fee and allocation certificates — replication software",
-  "version": "0.21.0",
+  "title": "Bounding the value of perfect demand information from partially linked records in capacity allocation — research software",
+  "version": "0.22.0",
   "upload_type": "software",
-  "description": "Research software and aggregate inputs for fee and allocation certificates in capacity-constrained service pricing. Includes two-sided robust fee bounds against incumbent retuning, tariff frontiers, optimal-allocation candidate sets, uniqueness tests and interval-box regret analysis. Evaluates six illustrative relative record prices on 284 fare grids under eight and seventeen demand laws. The new analysis uses archived aggregate bounds rather than new pricing optimizations. Original third-party source archives are not redistributed. Modeled pricing experiments are not observed airline profits or actual supplier tariffs. Reproduction instructions: v21/README.md.",
+  "description": "Research software for sharp identified intervals of perfect demand-information value in static separable capacity allocation with partially linked demand distributions. Includes a closed-form equal-value lower endpoint, capped-state layered linear programming for sharp bounds, a heterogeneous-value contiguous-block extension, conditional boundary-crossing and matching envelopes, chronological quota-policy replay, and empirical linkage diagnostics. Uses the original Expedia ICDM 2013 archive (9,917,530 offer rows; 399,344 click-positive queries) and a separate hotel reservation illustration. Evaluates 720 equal-value and 128 weighted linkage comparisons. Raw records and private daily intermediates are not redistributed. The calculations concern modeled static quota payoffs and finite empirical distributions, not causal pricing effects, observed profits or actual supplier fees. The archive documents exploratory research, not a submitted manuscript.",
   "license": "MIT",
   "creators": [
     {
@@ -11,13 +11,13 @@
     }
   ],
   "keywords": [
+    "capacity allocation",
+    "value of information",
+    "demand linkage",
+    "dependence uncertainty",
+    "multi-marginal optimal transport",
     "revenue management",
     "service operations",
-    "data procurement",
-    "measurement allocation",
-    "dynamic pricing",
-    "robust optimization",
-    "minimax regret",
     "reproducibility"
   ]
 }
