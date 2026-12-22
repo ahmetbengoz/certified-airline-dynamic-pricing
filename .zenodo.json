@@ -1,8 +1,8 @@
 {
-  "title": "Buying new measurements or improving the current rule? Bounding the fee for a change in demand data — replication software",
-  "version": "0.20.0",
+  "title": "Selecting a demand-measurement mix for capacity-constrained pricing: fee and allocation certificates — replication software",
+  "version": "0.21.0",
   "upload_type": "software",
-  "description": "Research software and aggregate inputs for a two-sided data-procurement fee screen against free incumbent retuning. Includes certified fee intervals, demand-family sensitivity, quote-decision regret bounds, a staged refinement audit, a model-agnostic calculator, matched stock/horizon experiments, interval-width diagnostics and a chronological hotel forecast benchmark. The archive reproduces the reported diagnostics from archived aggregate inputs; original provider archives are not redistributed. Modeled airline receipts and normalized-price experiments are not observed profits or field validation.",
+  "description": "Research software and aggregate inputs for fee and allocation certificates in capacity-constrained service pricing. Includes two-sided robust fee bounds against incumbent retuning, tariff frontiers, optimal-allocation candidate sets, uniqueness tests and interval-box regret analysis. Evaluates six illustrative relative record prices on 284 fare grids under eight and seventeen demand laws. The new analysis uses archived aggregate bounds rather than new pricing optimizations. Original third-party source archives are not redistributed. Modeled pricing experiments are not observed airline profits or actual supplier tariffs. Reproduction instructions: v21/README.md.",
   "license": "MIT",
   "creators": [
     {
@@ -11,12 +11,13 @@
     }
   ],
   "keywords": [
-    "decision support",
+    "revenue management",
+    "service operations",
     "data procurement",
-    "value of information",
+    "measurement allocation",
     "dynamic pricing",
+    "robust optimization",
     "minimax regret",
-    "demand uncertainty",
     "reproducibility"
   ]
 }
