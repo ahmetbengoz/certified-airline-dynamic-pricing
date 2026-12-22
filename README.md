@@ -1,10 +1,12 @@
 # Bounding the value of perfect demand information from partially linked records in capacity allocation
 
-## Reproduction archive — v0.22.0
+## Reproduction archive — v0.22.1
 
 Research software for identifying the value of perfect demand information under partially specified dependence in static, separable capacity allocation. This version develops an exact equal-value lower endpoint, a capped-state layered LP for sharp upper bounds, and a weighted contiguous-block extension. It is not a dynamic-pricing intervention or a claim that purchasing more records is profitable.
 
-Download `replication-v0.22.0.zip` at the corresponding release tag, extract it, and follow its `README.md`. The archive contains 53 files: proofs and research protocols, Python source, aggregate empirical results, validation and reproduction instructions.
+Packaging correction: v0.22.0 was tagged before the archive was committed. v0.22.1 includes the unchanged research archive; its original filename and internal version are intentionally retained. No scientific results or code have changed.
+
+Download `replication-v0.22.0.zip` at the v0.22.1 release tag, extract it, and follow its `README.md`. The archive contains 53 files: proofs and research protocols, Python source, aggregate empirical results, validation and reproduction instructions.
 
 Archive SHA-256: `025245a5d1b17b0d277145269f0976f885c4bafe4422fc43e1c54e85db6df9f3`.
 
