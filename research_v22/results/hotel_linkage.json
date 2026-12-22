@@ -1,0 +1,66 @@
+[
+  {
+    "hotel": "Resort Hotel",
+    "days": 243,
+    "capacity": 1,
+    "lower": 0,
+    "upper": 0.06584362139917699,
+    "observedJoint": 0.03703703703703705
+  },
+  {
+    "hotel": "Resort Hotel",
+    "days": 243,
+    "capacity": 3,
+    "lower": -6.213593882675773e-17,
+    "upper": 0.4403292181069959,
+    "observedJoint": 0.20987654320987653
+  },
+  {
+    "hotel": "Resort Hotel",
+    "days": 243,
+    "capacity": 5,
+    "lower": -2.5402633814468605e-16,
+    "upper": 1.082304526748971,
+    "observedJoint": 0.3292181069958845
+  },
+  {
+    "hotel": "Resort Hotel",
+    "days": 243,
+    "capacity": 7,
+    "lower": -1.2427187765351547e-16,
+    "upper": 1.57201646090535,
+    "observedJoint": 0.41563786008230463
+  },
+  {
+    "hotel": "City Hotel",
+    "days": 243,
+    "capacity": 1,
+    "lower": 0,
+    "upper": 0.012345679012345685,
+    "observedJoint": 0.012345679012345685
+  },
+  {
+    "hotel": "City Hotel",
+    "days": 243,
+    "capacity": 6,
+    "lower": 1.2792693287861887e-16,
+    "upper": 0.7242798353909466,
+    "observedJoint": 0.37448559670781917
+  },
+  {
+    "hotel": "City Hotel",
+    "days": 243,
+    "capacity": 9,
+    "lower": 3.8012574341075323e-16,
+    "upper": 1.6296296296296302,
+    "observedJoint": 0.5185185185185192
+  },
+  {
+    "hotel": "City Hotel",
+    "days": 243,
+    "capacity": 17,
+    "lower": -7.602514868215065e-16,
+    "upper": 1.3662551440329214,
+    "observedJoint": 0.5308641975308634
+  }
+]
