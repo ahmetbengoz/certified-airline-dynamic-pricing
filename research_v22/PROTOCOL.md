@@ -1,0 +1,15 @@
+# Real-record capacity-allocation evidence gate (2026-12-22)
+
+Exploratory protocol fixed before running the holdout comparison; not a preregistration. The earlier fare/pricing study is not yet revised. No new release or DOI is authorized by this pilot alone.
+
+Source: Antonio, de Almeida & Nunes (2019), Hotel booking demand datasets, DOI 10.1016/j.dib.2018.11.126; TidyTuesday combined CSV, blob 1dabe01810f742e874a73346d2ae9f28d7e13327. No raw customer records redistributed.
+
+Unit: arrival date x hotel x booking segment (Online TA vs other); exactly one night, positive total guests. Booked counts include cancellations. Final uncancelled records are completed stays. Study both hotels separately. No demand for unobserved/unbooked customers, real physical inventory, supplier prices or causal counterfactual prices are observed. The capacity experiment is an offline two-quota planning surrogate on observed reservation cohorts, not an actual acceptance or pricing intervention. Realized fulfilled slots are counted; no profits inferred.
+
+Calibration: July–September 2015. Development: February–December 2016. Untouched-for-selection test: January–August 2017. Rolling planning lead 28 days; history stops seven days earlier (audit outcome-status resolution). Retune each design on development only. No test-based selection. All days are included, including zero-record days. Capacities fixed from calibration quantiles 25%, 50%, 75%, 90% of completed daily bookings per hotel (deduplicate). Equal slot value primary. 
+
+Common hypothetical budget 56 units. Count-only day costs one unit; outcome-linked day costs 2, 4 or 8 units and also supplies the counts. Rich-budget fractions 0, .25, .5 (incumbent), .75, 1, using remaining budget for cheap days; evenly spaced linked days within the rolling history. Free initial archive is identical for all methods. Tune pooled vs weekday-weighted history and count thinning / adaptive rate / hybrid / linked-only alternatives; include a no-new-purchase legacy rule. Score allocation by realized min(quota, completed stays) in each cohort. Primary comparison: validation-selected mix versus separately validation-retuned .5 incumbent, rich price 4, median calibration capacity. Report all designs and tariffs, not just favorable cases. Paired 7/14/28-day block bootstrap is descriptive uncertainty conditional on fixed test selection, not population generalization. 
+
+Theory gate: derive and test the cross-capacity information-value identity for separable concave allocation with nested information; report a retrospective perfect-information ceiling conditional on weekday. Neither the identity nor the benchmark identifies a new price response. Do not claim priority over existing literature without review.
+
+Release gate: do not modify main/release metadata until the evidence is assessed. A pricing-specific source with linked offers and outcomes and credible identification of counterfactual response remains necessary for strong empirical pricing claims.
