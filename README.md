@@ -1,3 +1,21 @@
+# Bounding the value of perfect demand information from partially linked records in capacity allocation
+
+## Reproduction archive — v0.22.0
+
+Research software for identifying the value of perfect demand information under partially specified dependence in static, separable capacity allocation. This version develops an exact equal-value lower endpoint, a capped-state layered LP for sharp upper bounds, and a weighted contiguous-block extension. It is not a dynamic-pricing intervention or a claim that purchasing more records is profitable.
+
+Download `replication-v0.22.0.zip` at the corresponding release tag, extract it, and follow its `README.md`. The archive contains 53 files: proofs and research protocols, Python source, aggregate empirical results, validation and reproduction instructions.
+
+Archive SHA-256: `025245a5d1b17b0d277145269f0976f885c4bafe4422fc43e1c54e85db6df9f3`.
+
+The empirical analysis uses the supplied original Expedia ICDM 2013 archive (9,917,530 offer records, 399,344 unique click-positive queries and 276,593 booking queries) and an additional two-hotel reservation illustration. The full Expedia analysis evaluates 48 static quota scenarios and all 15 four-class linkage partitions (720 comparisons), plus 128 weighted contiguous-partition comparisons. The exact numerical implementation is checked against full Cartesian coupling LPs on 1,787 equal-value and 732 weighted small-instance partition cases. In a separate chronological policy replay, 5 of 48 richer-policy comparisons improve, 7 deteriorate and 36 tie. These do not support general acquisition profitability.
+
+A retrospective minimum-linkage exercise resolves the oracle threshold using less than full linkage in 170 of 191 non-tied comparisons. It assumes the useful linkage pattern is known retrospectively, not that it can be selected before linked data are obtained. Perfect-information headroom is not the value of a particular imperfect acquisition. Empirical coupling intervals are exact for the specified finite distributions, not population confidence intervals. Physical inventory, actual fees and margins, causal price changes, and outcome timestamps are not observed. Gross booking weights are illustrative. No source-level Expedia records, private daily intermediates or third-party source archives are redistributed. Reproduction requires the original source under applicable access terms. The earlier hotel experiment is pinned at [commit 013c019](https://github.com/ahmetbengoz/certified-airline-dynamic-pricing/tree/013c019b62e5623598d1e4c4c24c31cf1f3abba6/research_v22).
+
+## Prior pricing research — v0.21.0
+
+[Previous release](https://github.com/ahmetbengoz/certified-airline-dynamic-pricing/releases/tag/v0.21.0). Previous versions remain unchanged and retain their original scope.
+
 # Selecting a demand-measurement mix for capacity-constrained pricing: fee and allocation certificates
 
 Research software and aggregate inputs for demand-record allocation in capacity-constrained service pricing. The framework compares alternative measurement mixes with a freely retuned incumbent and distinguishes fee coverage, exclusion, and unresolved decisions from certification of an optimal allocation.
